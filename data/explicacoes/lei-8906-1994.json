@@ -1,0 +1,92 @@
+{
+  "id": "lei-8906-1994",
+  "resumo": "Disciplina a profissão de advogado e a Ordem dos Advogados do Brasil: atividades privativas, direitos e prerrogativas, inscrição, honorários, ética, infrações disciplinares e a organização e o processo interno da OAB.",
+  "texto": "## Para que serve\n\nA Lei nº 8.906, de 1994, é o Estatuto da Advocacia e da OAB. Ela parte da ideia, também presente no art. 133 da Constituição, de que o advogado é indispensável à administração da justiça e que, mesmo atuando em caráter privado, presta serviço público e exerce função social (art. 2º). A lei define o que só advogados podem fazer, garante direitos para o exercício da defesa, fixa deveres éticos e organiza a OAB, que seleciona, representa e disciplina a categoria.\n\n## Como a lei está organizada\n\n- **Título I – Da Advocacia** (arts. 1º a 43): atividade de advocacia, direitos do advogado, inscrição, sociedade de advogados, advogado empregado, honorários, incompatibilidades e impedimentos, ética e infrações e sanções disciplinares.\n- **Título II – Da Ordem dos Advogados do Brasil** (arts. 44 a 67): fins e organização, Conselho Federal, Conselhos Seccionais, Subseções, Caixa de Assistência e eleições.\n- **Título III – Do Processo na OAB** (arts. 68 a 77): regras gerais, processo disciplinar e recursos.\n- **Título IV – Disposições gerais e transitórias** (arts. 78 a 87).\n\n## Ideias principais\n\n- **Atividades privativas:** postular em juízo e prestar consultoria, assessoria e direção jurídicas são atividades de advogado; o habeas corpus, porém, pode ser impetrado por qualquer pessoa (art. 1º). Só quem está inscrito na OAB pode usar o título de advogado (art. 3º).\n- **Igualdade de tratamento:** não há hierarquia nem subordinação entre advogados, juízes e membros do Ministério Público (art. 6º).\n- **Prerrogativas:** o art. 7º lista os direitos do advogado, como exercer a profissão livremente em todo o país, a inviolabilidade do escritório e das comunicações profissionais, a comunicação reservada com cliente preso, o acesso a autos e a assistência ao cliente investigado. A própria lei admite a quebra da inviolabilidade por decisão judicial fundamentada, com regras detalhadas para busca e apreensão em escritório (parágrafos 6º e seguintes). O material da OAB sobre prerrogativas insiste que elas não são privilégios pessoais, mas garantias para a defesa do cliente.\n- **Crime de violação de prerrogativas:** incluído pela Lei nº 13.869, de 2019 (Lei de Abuso de Autoridade), o art. 7º-B tipifica a violação de certos incisos do art. 7º.\n- **Direitos da advogada:** o art. 7º-A, incluído em 2016, trata de direitos da advogada gestante, lactante, adotante ou que der à luz.\n- **Inscrição:** exige, entre outros requisitos, diploma em Direito, aprovação no Exame de Ordem e idoneidade moral (art. 8º).\n- **Sociedades:** advogados podem formar sociedade de advogados ou sociedade unipessoal de advocacia, registrada na OAB (art. 15); o art. 17-A permite a associação sem vínculo de emprego.\n- **Honorários:** são devidos os honorários contratados, os arbitrados pelo juiz e os de sucumbência (art. 22).\n- **Incompatibilidades e impedimentos:** a incompatibilidade proíbe totalmente a advocacia (por exemplo, para chefes do Executivo e certos cargos públicos) e o impedimento a proíbe parcialmente (arts. 27 e 28).\n- **Ética e disciplina:** o advogado deve manter independência (art. 31). O art. 34 lista as infrações disciplinares, e o art. 35 as sanções: censura, suspensão, exclusão e multa. O poder de punir é do Conselho Seccional onde ocorreu a infração (art. 70).\n- **A OAB:** é definida como serviço público, com personalidade jurídica e forma federativa, e tem entre suas finalidades defender a Constituição e o Estado democrático de direito (art. 44).\n\n## Mudanças recentes visíveis no texto\n\nA Lei nº 14.365, de 2022, foi a alteração mais ampla: incluiu o art. 2º-A (participação do advogado no processo legislativo), ampliou as hipóteses de sustentação oral e as garantias na busca em escritórios (art. 7º) e acrescentou os arts. 17-A, 17-B, 22-A e 24-A, entre outros pontos. Vários dispositivos trazem a nota \"Vide ADIN\", sinal de que foram questionados no STF.",
+  "pontos": [
+    {
+      "titulo": "Atividades privativas da advocacia",
+      "arts": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "titulo": "Advogado indispensável à justiça",
+      "arts": [
+        "2"
+      ]
+    },
+    {
+      "titulo": "Sem hierarquia entre advogado, juiz e MP",
+      "arts": [
+        "6"
+      ]
+    },
+    {
+      "titulo": "Direitos e prerrogativas do advogado",
+      "arts": [
+        "7"
+      ]
+    },
+    {
+      "titulo": "Direitos da advogada gestante e mãe",
+      "arts": [
+        "7-A"
+      ]
+    },
+    {
+      "titulo": "Crime de violar prerrogativas",
+      "arts": [
+        "7-B"
+      ]
+    },
+    {
+      "titulo": "Requisitos para inscrição e Exame de Ordem",
+      "arts": [
+        "8"
+      ]
+    },
+    {
+      "titulo": "Sociedade de advogados",
+      "arts": [
+        "15",
+        "17-A"
+      ]
+    },
+    {
+      "titulo": "Honorários advocatícios",
+      "arts": [
+        "22"
+      ]
+    },
+    {
+      "titulo": "Incompatibilidades e impedimentos",
+      "arts": [
+        "27",
+        "28"
+      ]
+    },
+    {
+      "titulo": "Infrações e sanções disciplinares",
+      "arts": [
+        "34",
+        "35"
+      ]
+    },
+    {
+      "titulo": "Finalidades e órgãos da OAB",
+      "arts": [
+        "44",
+        "45"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
+    "https://prerrogativas.oab.org.br/que-direito-e-esse"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "cpp",
+  "resumo": "O Código de Processo Penal (Decreto-Lei nº 3.689/1941) regula a investigação e o processo criminal: inquérito, ação penal, provas, prisões e medidas cautelares, julgamento, recursos e habeas corpus.",
+  "texto": "## Para que serve\n\nO Código Penal diz o que é crime; o Código de Processo Penal (CPP) diz **como** o Estado apura e julga um crime. Ele regula desde a investigação policial até a sentença, os recursos e parte da execução, sempre com garantias para a pessoa investigada ou acusada.\n\nO código é um decreto-lei de 1941, editado pelo Poder Executivo, e, segundo seu art. 810, entrou em vigor em 1º de janeiro de 1942. Desde então foi alterado muitas vezes para se ajustar à Constituição de 1988, que trouxe garantias como o contraditório, a ampla defesa e a presunção de inocência.\n\n## Como está organizado\n\n- **Livro I – Do processo em geral**: disposições preliminares; inquérito policial (a partir do art. 4º); ação penal (art. 24); ação civil; competência (art. 69); questões e processos incidentes; prova (art. 155); juiz, Ministério Público, acusado e defensor; prisão, medidas cautelares e liberdade provisória (art. 282); citações e intimações; sentença (art. 381).\n- **Livro II – Dos processos em espécie**: processo comum (a partir do art. 394, incluindo o procedimento do Tribunal do Júri), processos especiais (art. 503) e processos de competência do STF.\n- **Livro III – Nulidades e recursos** (arts. 563 e seguintes), incluindo apelação, recurso em sentido estrito, revisão criminal e habeas corpus (art. 647).\n- **Livro IV – Execução**, **Livro V – Relações com autoridade estrangeira** e **Livro VI – Disposições gerais**.\n\n## Ideias centrais\n\n- **Sistema acusatório.** O processo penal tem estrutura acusatória: o juiz não toma a iniciativa na investigação nem substitui a acusação na produção de provas (art. 3º-A).\n- **Juiz das garantias.** Um juiz próprio controla a legalidade da investigação e autoriza medidas que restringem direitos, como prisões e quebras de sigilo (art. 3º-B); sua competência termina com o recebimento da denúncia (art. 3º-C). O objetivo é que o juiz que acompanhou a investigação não seja o mesmo que julga. As notas remetem a ações no STF (ADI 6.298 e outras) sobre esses artigos.\n- **Inquérito e ação penal.** A polícia judiciária apura infrações e autoria (art. 4º). Nos crimes de ação pública, quem acusa é o Ministério Público, por denúncia (art. 24), que deve descrever o fato com todas as circunstâncias (art. 41).\n- **Acordo de não persecução penal.** Em crimes sem violência ou grave ameaça e com pena mínima inferior a quatro anos, o Ministério Público pode propor um acordo ao investigado que confessar, em vez de oferecer denúncia (art. 28-A).\n- **Provas.** O juiz não pode condenar com base apenas em elementos do inquérito (art. 155). Provas ilícitas são inadmissíveis (art. 157). A cadeia de custódia documenta o caminho de cada vestígio (arts. 158-A e seguintes). O acusado tem direito de permanecer calado (art. 186).\n- **Prisão e cautelares.** Ninguém será preso senão em flagrante ou por ordem judicial escrita e fundamentada (art. 283). Após a prisão em flagrante, o juiz deve fazer audiência de custódia em até 24 horas (art. 310). A preventiva tem requisitos próprios (arts. 312 e 313) e deve ser revista a cada 90 dias (art. 316, parágrafo único). Há alternativas à prisão, como monitoração eletrônica e recolhimento domiciliar (art. 319).\n- **Júri.** Crimes dolosos contra a vida seguem procedimento próprio, com a pronúncia do acusado quando há prova da materialidade e indícios de autoria (art. 413).\n- **Nulidades e recursos.** Não se anula ato sem prejuízo (art. 563). Contra sentenças cabe apelação (art. 593), e o habeas corpus protege a liberdade de locomoção (art. 647).\n\n## Mudanças recentes visíveis no texto\n\nA Lei nº 13.964, de 2019 (pacote anticrime), foi a reforma recente mais ampla: incluiu o juiz das garantias (arts. 3º-B a 3º-F), o acordo de não persecução penal (art. 28-A), a cadeia de custódia (arts. 158-A a 158-F) e a revisão periódica da preventiva. Leis de 2026, como a Lei nº 15.358, alteraram dispositivos sobre o juiz das garantias, a audiência de custódia e a prisão preventiva (arts. 3º-B, 310 e 313).",
+  "pontos": [
+    {
+      "titulo": "Sistema acusatório",
+      "arts": [
+        "3-A"
+      ]
+    },
+    {
+      "titulo": "Juiz das garantias",
+      "arts": [
+        "3-B",
+        "3-C"
+      ]
+    },
+    {
+      "titulo": "Inquérito policial",
+      "arts": [
+        "4",
+        "5",
+        "10"
+      ]
+    },
+    {
+      "titulo": "Ação penal e denúncia",
+      "arts": [
+        "24",
+        "41"
+      ]
+    },
+    {
+      "titulo": "Acordo de não persecução penal",
+      "arts": [
+        "28-A"
+      ]
+    },
+    {
+      "titulo": "Prova, provas ilícitas e cadeia de custódia",
+      "arts": [
+        "155",
+        "157",
+        "158-A"
+      ]
+    },
+    {
+      "titulo": "Direito ao silêncio no interrogatório",
+      "arts": [
+        "186"
+      ]
+    },
+    {
+      "titulo": "Prisão em flagrante e audiência de custódia",
+      "arts": [
+        "283",
+        "301",
+        "302",
+        "310"
+      ]
+    },
+    {
+      "titulo": "Prisão preventiva",
+      "arts": [
+        "312",
+        "313",
+        "316"
+      ]
+    },
+    {
+      "titulo": "Medidas cautelares diversas da prisão",
+      "arts": [
+        "282",
+        "319"
+      ]
+    },
+    {
+      "titulo": "Tribunal do Júri: pronúncia",
+      "arts": [
+        "406",
+        "413"
+      ]
+    },
+    {
+      "titulo": "Nulidades, recursos e habeas corpus",
+      "arts": [
+        "563",
+        "593",
+        "621",
+        "647"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "https://www12.senado.leg.br/noticias/materias/2019/12/26/pacote-anticrime-e-sancionado-com-vetos"
+  ]
+}

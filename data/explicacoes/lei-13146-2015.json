@@ -1,0 +1,92 @@
+{
+  "id": "lei-13146-2015",
+  "resumo": "Institui a Lei Brasileira de Inclusão (Estatuto da Pessoa com Deficiência), que garante igualdade, acessibilidade e direitos fundamentais à pessoa com deficiência e reformula as regras de capacidade civil e curatela.",
+  "texto": "## Para que serve\n\nA Lei nº 13.146, de 2015, chamada Lei Brasileira de Inclusão (LBI) ou Estatuto da Pessoa com Deficiência, busca assegurar o exercício dos direitos e liberdades da pessoa com deficiência em igualdade de condições, com vistas à inclusão social e à cidadania (art. 1º). Tem como base a Convenção da ONU sobre os Direitos das Pessoas com Deficiência, que o Brasil incorporou com status de emenda constitucional (art. 1º, parágrafo único). Sancionada em julho de 2015, entrou em vigor 180 dias após a publicação (art. 127), em janeiro de 2016; segundo a Agência Senado, o texto foi relatado na Câmara por Mara Gabrilli e ajustado à Convenção.\n\n## Como a lei está organizada\n\n- **Parte Geral**\n  - Título I – disposições preliminares: conceitos, igualdade e não discriminação, atendimento prioritário (arts. 1º a 9º).\n  - Título II – direitos fundamentais: vida, habilitação e reabilitação, saúde, educação, moradia, trabalho, assistência e previdência, cultura e lazer, transporte e mobilidade (arts. 10 a 52).\n  - Título III – acessibilidade: regras gerais, informação e comunicação, tecnologia assistiva e participação na vida pública e política (arts. 53 a 76).\n  - Título IV – ciência e tecnologia (arts. 77 e 78).\n- **Parte Especial**\n  - Título I – acesso à justiça e reconhecimento igual perante a lei (arts. 79 a 87).\n  - Título II – crimes e infrações administrativas (arts. 88 a 91).\n  - Título III – disposições finais e transitórias, com alterações em várias leis, inclusive no Código Civil (arts. 92 a 127).\n\n## Ideias principais\n\n- **Conceito social de deficiência:** pessoa com deficiência é quem tem impedimento de longo prazo (físico, mental, intelectual ou sensorial) que, em interação com barreiras, pode obstruir sua participação plena na sociedade. A avaliação, quando necessária, é biopsicossocial, feita por equipe multiprofissional (art. 2º). O foco passa a estar nas barreiras, e não apenas na condição da pessoa.\n- **Não discriminação:** discriminação inclui a recusa de adaptações razoáveis (art. 4º), e praticar, induzir ou incitar discriminação é crime (art. 88).\n- **Capacidade civil:** a deficiência não afeta a plena capacidade civil, inclusive para casar, ter filhos e exercer direitos sexuais e reprodutivos (art. 6º). A curatela passa a ser medida extraordinária e atinge apenas atos patrimoniais e negociais, sem alcançar corpo, casamento, saúde, trabalho ou voto (arts. 84 e 85). A lei alterou o Código Civil (art. 114) e criou a tomada de decisão apoiada, em que a pessoa escolhe ao menos duas pessoas de confiança para apoiá-la em decisões (art. 116).\n- **Prioridade:** atendimento prioritário em diversas situações, como socorro, serviços públicos e tramitação processual (art. 9º).\n- **Educação inclusiva:** sistema educacional inclusivo em todos os níveis (art. 27); as escolas privadas devem cumprir essas obrigações e não podem cobrar valores adicionais por isso (art. 28, § 1º).\n- **Trabalho:** direito a trabalho de livre escolha, em ambiente acessível e inclusivo (art. 34).\n- **Mobilidade:** reserva de 2% das vagas de estacionamento (art. 47) e de 10% da frota de táxis acessíveis, sem cobrança diferenciada (art. 51).\n- **Acessibilidade:** é direito que garante vida independente (art. 53), com o desenho universal como regra geral (art. 55); sites de empresas com sede ou representação no país e de órgãos de governo devem ser acessíveis (art. 63).\n- **Participação política e justiça:** direito de votar e ser votado com acessibilidade (art. 76) e acesso à justiça com adaptações e tecnologia assistiva (art. 79).\n- **Auxílio-inclusão:** benefício para a pessoa com deficiência moderada ou grave que recebe o BPC e passa a exercer atividade remunerada (art. 94).\n\n## Mudanças recentes visíveis no texto\n\nEntre as notas, a Lei nº 14.624, de 2023, incluiu o art. 2º-A, que institui o cordão de girassóis como símbolo opcional de identificação de deficiências ocultas; leis de 2025 trouxeram outros ajustes, como o art. 62-A.",
+  "pontos": [
+    {
+      "titulo": "Objetivo e base na Convenção da ONU",
+      "arts": [
+        "1"
+      ]
+    },
+    {
+      "titulo": "Quem é pessoa com deficiência",
+      "arts": [
+        "2"
+      ]
+    },
+    {
+      "titulo": "Igualdade e não discriminação",
+      "arts": [
+        "4"
+      ]
+    },
+    {
+      "titulo": "Plena capacidade civil",
+      "arts": [
+        "6"
+      ]
+    },
+    {
+      "titulo": "Atendimento prioritário",
+      "arts": [
+        "9"
+      ]
+    },
+    {
+      "titulo": "Educação inclusiva",
+      "arts": [
+        "27",
+        "28"
+      ]
+    },
+    {
+      "titulo": "Direito ao trabalho",
+      "arts": [
+        "34"
+      ]
+    },
+    {
+      "titulo": "Vagas de estacionamento e táxis",
+      "arts": [
+        "47",
+        "51"
+      ]
+    },
+    {
+      "titulo": "Acessibilidade, desenho universal e sites",
+      "arts": [
+        "53",
+        "55",
+        "63"
+      ]
+    },
+    {
+      "titulo": "Curatela restrita a atos patrimoniais",
+      "arts": [
+        "84",
+        "85"
+      ]
+    },
+    {
+      "titulo": "Tomada de decisão apoiada",
+      "arts": [
+        "116"
+      ]
+    },
+    {
+      "titulo": "Crime de discriminação",
+      "arts": [
+        "88"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+    "https://www12.senado.leg.br/noticias/materias/2016/01/21/lei-brasileira-de-inclusao-entra-em-vigor-e-beneficia-45-milhoes-de-brasileiros"
+  ]
+}

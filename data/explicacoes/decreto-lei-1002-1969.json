@@ -1,0 +1,99 @@
+{
+  "id": "decreto-lei-1002-1969",
+  "resumo": "Código de Processo Penal Militar: regula a investigação (inquérito policial militar), a ação penal, a competência, as prisões, as provas, os processos especiais, os recursos e a execução nos crimes militares, em tempo de paz e de guerra.",
+  "texto": "## Para que serve\n\nO Decreto-Lei nº 1.002, de 21 de outubro de 1969, é o Código de Processo Penal Militar (CPPM). Editado no mesmo dia do Código Penal Militar, ele define **como** se apuram e se julgam os crimes militares, em tempo de paz e de guerra (art. 1º). Se houver divergência entre suas normas e tratados de que o Brasil seja signatário, prevalecem os tratados (art. 1º, § 1º). Nos casos omissos, o próprio Código manda recorrer à legislação processual penal comum, à jurisprudência e aos princípios gerais (art. 3º).\n\nO texto conserva a linguagem da época: fala em \"auditor\" e em ministros da Marinha, do Exército e da Aeronáutica (art. 7º). Hoje a organização da Justiça Militar da União é definida pela Lei nº 8.457, de 1992, que, desde a Lei nº 13.774, de 2018, convive com os Conselhos de Justiça e o julgamento por juiz singular em certos casos – tema debatido em publicações do Ministério Público Militar.\n\n## Como o Código está organizado\n\n- **Livro I** (arts. 1º a 383): aplicação da lei, polícia judiciária militar, inquérito policial militar, ação penal, juiz e partes, denúncia, foro militar, competência, conflitos, questões prejudiciais, incidentes, medidas preventivas e assecuratórias (prisões, menagem, liberdade provisória), citações e provas.\n- **Livro II – Processos em espécie** (arts. 384 a 498): processo ordinário e processos especiais, como deserção, insubmissão, habeas corpus e processos de competência originária do Superior Tribunal Militar.\n- **Livro III – Nulidades e recursos** (arts. 499 a 587).\n- **Livro IV – Execução** (arts. 588 a 674): execução das penas, suspensão condicional, livramento condicional, indulto, anistia e reabilitação.\n- **Livro V – Justiça Militar em tempo de guerra** (arts. 675 a 718).\n\n## Ideias principais\n\n- **Polícia judiciária militar:** é exercida pelas autoridades militares e apura os crimes militares e sua autoria (arts. 7º e 8º).\n- **Inquérito policial militar (IPM):** é a apuração sumária do fato e da autoria, de caráter provisório, para fornecer elementos à ação penal (art. 9º). Deve terminar em 20 dias com o indiciado preso ou 40 dias se solto, prorrogáveis (art. 20), e se encerra com relatório (art. 22). Desde a Lei nº 13.964, de 2019, policiais e bombeiros militares investigados por uso de força letal no exercício da função devem ser citados e podem constituir defensor (art. 16-A).\n- **Ação penal:** é sempre pública e promovida por denúncia do Ministério Público Militar (art. 29), quando houver prova do fato e indícios de autoria (art. 30); a denúncia tem requisitos próprios (art. 77).\n- **Foro militar:** é especial e, exceto nos crimes dolosos contra a vida praticados contra civil, a ele estão sujeitos militares e, em certos casos, civis (art. 82, com redação da Lei nº 9.299, de 1996).\n- **Prisões e medidas:** o Código regula a prisão provisória (art. 220), o flagrante – militares devem prender desertores e insubmissos (art. 243) –, a prisão preventiva decretada pelo auditor ou pelo Conselho de Justiça (art. 254) e a **menagem**, instituto típico da Justiça Militar que permite ao acusado aguardar o processo em local determinado, nos crimes com pena máxima de até quatro anos (art. 263).\n- **Interrogatório:** ocorre após o recebimento da denúncia (art. 302).\n- **Processos especiais:** a deserção tem rito próprio, iniciado pelo termo de deserção lavrado pelo comandante (art. 451); o habeas corpus é regulado a partir do art. 466.\n- **Nulidades e recursos:** nenhum ato é anulado sem prejuízo para a acusação ou a defesa (art. 499). Das decisões cabem recurso em sentido estrito, apelação e outros (arts. 510 e 526), além da revisão de processos findos (art. 550).\n- **Tempo de guerra:** o Livro V traz um processo mais rápido, com prazos muito curtos, como cinco dias para concluir o inquérito (art. 675).\n\n## Mudanças visíveis no texto\n\nAs alterações mais numerosas vêm da Lei nº 8.236, de 1991 (processo de deserção) e da Lei nº 6.544, de 1978. Mais recentemente, a Lei nº 14.752, de 2023, alterou as regras sobre abandono do processo pelo defensor (art. 71).",
+  "pontos": [
+    {
+      "titulo": "Aplicação do Código e tratados",
+      "arts": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "titulo": "Polícia judiciária militar",
+      "arts": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "titulo": "Inquérito policial militar",
+      "arts": [
+        "9",
+        "20",
+        "22"
+      ]
+    },
+    {
+      "titulo": "Defesa de policiais investigados por uso de força",
+      "arts": [
+        "16-A"
+      ]
+    },
+    {
+      "titulo": "Ação penal e denúncia do MP Militar",
+      "arts": [
+        "29",
+        "30",
+        "77"
+      ]
+    },
+    {
+      "titulo": "Foro militar",
+      "arts": [
+        "82"
+      ]
+    },
+    {
+      "titulo": "Prisão provisória, flagrante e preventiva",
+      "arts": [
+        "220",
+        "243",
+        "254"
+      ]
+    },
+    {
+      "titulo": "Menagem",
+      "arts": [
+        "263",
+        "264"
+      ]
+    },
+    {
+      "titulo": "Processo de deserção",
+      "arts": [
+        "451"
+      ]
+    },
+    {
+      "titulo": "Habeas corpus",
+      "arts": [
+        "466"
+      ]
+    },
+    {
+      "titulo": "Nulidades e recursos",
+      "arts": [
+        "499",
+        "510",
+        "526",
+        "550"
+      ]
+    },
+    {
+      "titulo": "Processo em tempo de guerra",
+      "arts": [
+        "675"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del1002Compilado.htm",
+    "https://revista.mpm.mp.br/rmpm/article/view/109"
+  ]
+}

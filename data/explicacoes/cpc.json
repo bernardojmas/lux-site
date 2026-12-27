@@ -1,0 +1,27 @@
+{
+  "id": "cpc",
+  "resumo": "O Código de Processo Civil (Lei nº 13.105/2015) define como tramitam as ações judiciais não penais: como se pede, como se prova, como o juiz decide, como se recorre e como se cobra o que foi decidido.",
+  "texto": "## Para que serve\n\nO Código de Processo Civil (CPC) é o \"manual de regras\" dos processos judiciais que não são criminais: cobranças, indenizações, ações de família, despejos, disputas contratuais e muitas outras. Ele também se aplica, de forma supletiva, a processos eleitorais, trabalhistas e administrativos quando as leis próprias forem omissas (art. 15).\n\nO código foi preparado a partir de uma comissão de juristas criada no Senado em 2009, tramitou como PLS 166/2010 e foi sancionado em março de 2015. Pelo art. 1.045, entrou em vigor um ano depois da publicação, em março de 2016, revogando o CPC de 1973 e passando a valer imediatamente para os processos em andamento (art. 1.046).\n\n## Como está organizado\n\n- **Parte Geral**: Livro I – normas processuais civis (as normas fundamentais, arts. 1º a 15); Livro II – função jurisdicional (jurisdição e competência); Livro III – sujeitos do processo (partes, advogados, juiz, Ministério Público, Defensoria); Livro IV – atos processuais (forma, prazos, comunicação); Livro V – tutela provisória; Livro VI – formação, suspensão e extinção do processo.\n- **Parte Especial**: Livro I – processo de conhecimento e cumprimento de sentença (a partir do art. 318); Livro II – processo de execução (a partir do art. 771); Livro III – processos nos tribunais e recursos (a partir do art. 926); Livro Complementar – disposições finais e transitórias.\n\n## Ideias centrais\n\n- **Normas fundamentais.** O processo deve ser interpretado conforme a Constituição (art. 1º). Ninguém pode ser impedido de levar uma lesão ou ameaça a direito ao Judiciário (art. 3º), e as partes têm direito a uma solução em prazo razoável (art. 4º). Todos devem agir com boa-fé (art. 5º) e cooperar (art. 6º).\n- **Contraditório real.** O juiz não pode decidir contra uma parte sem ouvi-la (art. 9º), nem usar um fundamento sobre o qual as partes não puderam se manifestar, ainda que seja matéria que ele poderia conhecer de ofício (art. 10).\n- **Solução consensual.** O Estado deve promover acordos sempre que possível, e conciliação e mediação devem ser estimuladas por juízes, advogados, defensores e promotores (art. 3º, §§ 2º e 3º). Os tribunais devem criar centros de solução consensual (art. 165), e, em regra, o processo começa com uma audiência de conciliação ou mediação (art. 334). As partes também podem ajustar o procedimento por negócio processual (art. 190).\n- **Prazos em dias úteis.** Prazos processuais em dias contam apenas dias úteis (art. 219).\n- **Tutela provisória.** O juiz pode antecipar uma proteção com base em urgência ou evidência (art. 294); a urgência exige probabilidade do direito e perigo de dano (art. 300).\n- **Prova e sentença.** Em regra, o autor prova o fato constitutivo de seu direito e o réu os fatos que o impedem ou extinguem (art. 373). A sentença precisa ser fundamentada, e o art. 489 lista o que não se considera fundamentação válida.\n- **Precedentes.** Os tribunais devem manter jurisprudência estável, íntegra e coerente (art. 926), e juízes devem observar decisões do STF em controle concentrado, súmulas vinculantes e julgamentos de casos repetitivos, entre outros (art. 927). Para muitas ações iguais existe o incidente de resolução de demandas repetitivas (art. 976).\n- **Recursos e execução.** Os recursos cabíveis estão listados no art. 994; contra decisões interlocutórias, o agravo de instrumento cabe nas hipóteses do art. 1.015. O cumprimento de sentença de quantia certa segue o art. 523, e o art. 833 lista bens impenhoráveis.\n\n## Mudanças recentes visíveis no texto\n\nA ordem cronológica de julgamento do art. 12 aparece hoje como \"preferencial\". As notas mostram que a Lei nº 15.484, de 2026, incluiu o art. 1.035-A, que trata da relevância da questão de direito federal no recurso especial, e alterou dispositivos sobre precedentes e recursos (como os arts. 927, 988 e 1.030).",
+  "pontos": [
+    {"titulo": "Normas fundamentais do processo", "arts": ["1", "3", "4", "5", "6"]},
+    {"titulo": "Contraditório e vedação de decisão surpresa", "arts": ["9", "10"]},
+    {"titulo": "Conciliação e mediação", "arts": ["165", "334"]},
+    {"titulo": "Negócio jurídico processual", "arts": ["190"]},
+    {"titulo": "Contagem de prazos em dias úteis", "arts": ["219"]},
+    {"titulo": "Gratuidade da justiça e honorários", "arts": ["98", "85"]},
+    {"titulo": "Tutela de urgência e de evidência", "arts": ["294", "300", "311"]},
+    {"titulo": "Petição inicial e ônus da prova", "arts": ["319", "373"]},
+    {"titulo": "Sentença, fundamentação e coisa julgada", "arts": ["487", "489", "502"]},
+    {"titulo": "Cumprimento de sentença e impenhorabilidade", "arts": ["523", "833"]},
+    {"titulo": "Precedentes e demandas repetitivas", "arts": ["926", "927", "976"]},
+    {"titulo": "Recursos", "arts": ["994", "1009", "1015", "1035-A"]}
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+    "https://www12.senado.leg.br/noticias/materias/2016/03/18/novo-codigo-de-processo-civil-ja-esta-valendo"
+  ]
+}

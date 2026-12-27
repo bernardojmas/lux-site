@@ -1,0 +1,96 @@
+{
+  "id": "decreto-lei-1001-1969",
+  "resumo": "Código Penal Militar: define o que é crime militar em tempo de paz e de guerra, as regras gerais de aplicação da lei penal militar, as penas e os crimes militares em espécie.",
+  "texto": "## Para que serve\n\nO Decreto-Lei nº 1.001, de 21 de outubro de 1969, é o Código Penal Militar (CPM). Ele é aplicado pela Justiça Militar – da União, para as Forças Armadas, e dos Estados, para policiais e bombeiros militares – e protege bens próprios da vida militar, como a hierarquia, a disciplina, o serviço e a administração militares, além de bens comuns como a vida e o patrimônio quando atingidos em contexto militar. Foi editado durante o regime militar, junto com o Código de Processo Penal Militar, e continua em vigor com muitas alterações.\n\n## Como o Código está organizado\n\n- **Parte Geral – Livro Único** (arts. 1º a 135): aplicação da lei penal militar, crime, imputabilidade, concurso de agentes, penas, medidas de segurança, ação penal e extinção da punibilidade.\n- **Parte Especial – Livro I: crimes militares em tempo de paz** (arts. 136 a 354): crimes contra a segurança externa do país, contra a autoridade ou disciplina militar, contra o serviço e o dever militar, contra a pessoa, contra o patrimônio, contra a incolumidade pública, contra a administração militar e contra a administração da Justiça Militar.\n- **Parte Especial – Livro II: crimes militares em tempo de guerra** (arts. 355 a 410): favorecimento ao inimigo, hostilidade, crimes contra a pessoa e o patrimônio, entre outros.\n\n## Ideias principais\n\n- **Legalidade:** não há crime sem lei anterior que o defina nem pena sem prévia cominação (art. 1º).\n- **O que é crime militar:** o art. 9º é o coração do Código. Em tempo de paz, são militares os crimes previstos só no CPM ou nele definidos de modo diverso da lei comum e, desde a Lei nº 13.491, de 2017, também crimes da legislação penal comum quando praticados nas situações listadas – por exemplo, por militar da ativa contra militar na mesma situação ou por militar em serviço. Crimes dolosos contra a vida cometidos por militares contra civil vão, em regra, ao Tribunal do Júri (§ 1º), salvo quando praticados por militares das Forças Armadas nas hipóteses do § 2º, como em operações de garantia da lei e da ordem. O art. 10 define os crimes militares em tempo de guerra.\n- **Teoria do crime:** causalidade (art. 29), crime consumado e tentado (art. 30) e crime doloso e culposo (art. 33).\n- **Penas:** o CPM prevê penas principais próprias, como morte, reclusão, detenção, prisão e impedimento, entre outras (art. 55). A pena de morte, executada por fuzilamento (art. 56), só se aplica em tempo de guerra, como nos crimes de traição (art. 355). Penas curtas aplicadas a militar são convertidas em prisão cumprida em estabelecimento militar (art. 59). A suspensão condicional da pena segue regras próprias (art. 84) e não se aplica em tempo de guerra (art. 88).\n- **Crimes tipicamente militares:** motim e revolta (art. 149), violência contra superior (art. 157), desrespeito a superior (art. 160), recusa de obediência (art. 163), insubmissão do convocado (art. 183), deserção – ausentar-se sem licença por mais de oito dias (art. 187) –, abandono de posto (art. 195) e embriaguez em serviço (art. 202).\n- **Crimes comuns em contexto militar:** homicídio (art. 205), tráfico ou posse de entorpecente em área sob administração militar (art. 290), peculato (art. 303) e corrupção passiva (art. 308).\n\n## A reforma de 2023\n\nQuase 200 notas do texto citam a Lei nº 14.688, de 2023. Segundo a Agência Senado, essa lei atualizou o CPM para compatibilizá-lo com as reformas do Código Penal comum, com a Constituição e com a Lei dos Crimes Hediondos. Entre as mudanças visíveis no texto estão a pena de 5 a 15 anos para tráfico de drogas (art. 290, § 5º), a punição do militar que se apresenta ao serviço sob efeito de entorpecente (art. 290, § 3º) e novas redações em vários artigos da Parte Geral e da Parte Especial. Itens da lei foram vetados, como o § 3º do art. 9º, que aparece como \"(VETADO)\".",
+  "pontos": [
+    {
+      "titulo": "Crimes militares em tempo de paz",
+      "arts": [
+        "9"
+      ]
+    },
+    {
+      "titulo": "Crimes militares em tempo de guerra",
+      "arts": [
+        "10"
+      ]
+    },
+    {
+      "titulo": "Causalidade, consumação e dolo",
+      "arts": [
+        "29",
+        "30",
+        "33"
+      ]
+    },
+    {
+      "titulo": "Penas principais e pena de morte",
+      "arts": [
+        "55",
+        "56"
+      ]
+    },
+    {
+      "titulo": "Suspensão condicional da pena",
+      "arts": [
+        "84",
+        "88"
+      ]
+    },
+    {
+      "titulo": "Motim e revolta",
+      "arts": [
+        "149"
+      ]
+    },
+    {
+      "titulo": "Violência, desrespeito e insubordinação",
+      "arts": [
+        "157",
+        "160",
+        "163"
+      ]
+    },
+    {
+      "titulo": "Insubmissão e deserção",
+      "arts": [
+        "183",
+        "187"
+      ]
+    },
+    {
+      "titulo": "Abandono de posto e embriaguez em serviço",
+      "arts": [
+        "195",
+        "202"
+      ]
+    },
+    {
+      "titulo": "Drogas em ambiente militar",
+      "arts": [
+        "290"
+      ]
+    },
+    {
+      "titulo": "Peculato e corrupção",
+      "arts": [
+        "303",
+        "308"
+      ]
+    },
+    {
+      "titulo": "Traição em tempo de guerra",
+      "arts": [
+        "355"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001compilado.htm",
+    "https://www12.senado.leg.br/noticias/materias/2023/09/21/lei-que-atualiza-codigo-penal-militar-e-sancionada-com-vetos"
+  ]
+}

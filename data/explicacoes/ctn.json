@@ -1,0 +1,28 @@
+{
+  "id": "ctn",
+  "resumo": "O Código Tributário Nacional (Lei nº 5.172/1966) traz as normas gerais de direito tributário válidas para União, Estados, Distrito Federal e Municípios: o que é tributo, como nasce a obrigação de pagar, quem paga, como se cobra e quando o crédito se extingue.",
+  "texto": "## Para que serve\n\nO CTN não cria impostos específicos (isso é feito pela lei de cada ente). Ele dá as **regras gerais** que todos os entes devem seguir ao criar, cobrar e fiscalizar tributos: conceitos, fato gerador, responsabilidade, lançamento, prazos de decadência e prescrição, garantias do crédito e dívida ativa. Por isso é uma das leis mais citadas por advogados, contadores e pela própria administração tributária.\n\nA lei é de 25 de outubro de 1966 e, pelo art. 218, entrou em vigor em 1º de janeiro de 1967. Foi editada com base na Emenda Constitucional nº 18, de 1965, que reformou o sistema tributário (arts. 1º e 2º). O nome \"Código Tributário Nacional\" foi dado pelo Ato Complementar nº 36, de 1967. Como hoje a Constituição reserva à lei complementar as normas gerais tributárias, as notas do texto mostram que o CTN tem sido alterado por leis complementares.\n\n## Como está organizado\n\n- **Disposição preliminar** (art. 1º).\n- **Livro Primeiro – Sistema Tributário Nacional**: disposições gerais; competência tributária (arts. 6º a 15, incluindo as limitações do art. 9º); impostos (arts. 16 a 76); taxas (arts. 77 a 80); contribuição de melhoria (arts. 81 e 82); um Título V-A incluído recentemente sobre contribuição municipal para iluminação pública e monitoramento (art. 82-A); e distribuição de receitas.\n- **Livro Segundo – Normas Gerais de Direito Tributário**: legislação tributária (vigência, aplicação, interpretação e integração, arts. 96 a 112); obrigação tributária (arts. 113 a 138); crédito tributário (arts. 139 a 193); administração tributária (fiscalização, dívida ativa, certidões e, recentemente, processo administrativo fiscal).\n\n## Ideias centrais\n\n- **Conceito de tributo.** Tributo é prestação em dinheiro, compulsória, que não é punição por ato ilícito, criada por lei e cobrada por atividade administrativa vinculada (art. 3º). Sua natureza é definida pelo fato gerador, não pelo nome dado (art. 4º).\n- **Espécies.** O CTN lista impostos, taxas e contribuições de melhoria (art. 5º). Imposto independe de atividade estatal específica (art. 16); taxa remunera poder de polícia ou serviço público específico e divisível (art. 77); contribuição de melhoria custeia obra pública que valoriza imóveis (art. 81).\n- **Legalidade.** Só a lei pode criar ou extinguir tributos, definir fato gerador, alíquota, base de cálculo e penalidades (art. 97). Normas sobre isenção e suspensão do crédito são interpretadas literalmente (art. 111).\n- **Obrigação tributária.** Pode ser principal (pagar) ou acessória (deveres como declarar) (art. 113). O fato gerador é a situação definida em lei como necessária e suficiente para a obrigação (art. 114). Sujeito passivo é quem deve pagar (art. 121); a lei pode atribuir responsabilidade a terceiros (art. 128), e administradores respondem pessoalmente por atos com excesso de poderes ou infração de lei (art. 135).\n- **Crédito e lançamento.** O crédito é constituído pelo lançamento, ato privativo da autoridade administrativa (art. 142). No lançamento por homologação, o contribuinte antecipa o pagamento e o Fisco confere depois (art. 150).\n- **Suspensão, extinção e exclusão.** O art. 151 lista o que suspende a cobrança (como depósito integral e parcelamento); o art. 156, o que extingue o crédito (pagamento, compensação, prescrição, decadência, entre outros); o art. 175, o que o exclui (isenção e anistia).\n- **Prazos de cinco anos.** O Fisco tem cinco anos para lançar (decadência, art. 173) e cinco anos para cobrar o crédito já constituído (prescrição, art. 174).\n- **Dívida ativa.** O crédito não pago é inscrito em dívida ativa (art. 201), que tem presunção de certeza e liquidez (art. 204).\n\n## Mudanças recentes visíveis no texto\n\nAs notas registram alterações de 2026. A Lei Complementar nº 236, de 2026, incluiu, entre outros, o art. 113-A (proporcionalidade das multas), o art. 194-A (vinculação da administração tributária a decisões do STF e do STJ) e um capítulo sobre processo administrativo fiscal (arts. 208-A e seguintes). A Lei Complementar nº 227, de 2026, incluiu o art. 82-A.",
+  "pontos": [
+    {"titulo": "Conceito e espécies de tributo", "arts": ["3", "4", "5"]},
+    {"titulo": "Competência e limitações ao poder de tributar", "arts": ["6", "7", "9"]},
+    {"titulo": "Imposto, taxa e contribuição de melhoria", "arts": ["16", "77", "81"]},
+    {"titulo": "Reserva de lei", "arts": ["97"]},
+    {"titulo": "Interpretação da legislação tributária", "arts": ["108", "111"]},
+    {"titulo": "Obrigação tributária e fato gerador", "arts": ["113", "114", "116"]},
+    {"titulo": "Sujeito passivo e responsabilidade", "arts": ["121", "128", "135"]},
+    {"titulo": "Lançamento", "arts": ["142", "150"]},
+    {"titulo": "Suspensão, extinção e exclusão do crédito", "arts": ["151", "156", "175"]},
+    {"titulo": "Decadência e prescrição", "arts": ["173", "174"]},
+    {"titulo": "Repetição de indébito", "arts": ["165"]},
+    {"titulo": "Dívida ativa", "arts": ["201", "204"]},
+    {"titulo": "Proporcionalidade das multas (2026)", "arts": ["113-A"]}
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-norma-pl.html"
+  ]
+}

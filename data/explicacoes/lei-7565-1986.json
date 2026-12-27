@@ -1,0 +1,96 @@
+{
+  "id": "lei-7565-1986",
+  "resumo": "Disciplina o direito aeronáutico brasileiro: espaço aéreo, aeroportos e infraestrutura, aeronaves, tripulação, serviços aéreos, contrato de transporte aéreo, responsabilidade civil, infrações e prazos.",
+  "texto": "## Para que serve\n\nA Lei nº 7.565, de 1986, é o Código Brasileiro de Aeronáutica (CBA). Ele organiza o direito aeronáutico, que é regido em conjunto pelos tratados internacionais de que o Brasil é parte, pelo próprio Código e pela legislação complementar (art. 1º). O texto original foi escrito quando a aviação era supervisionada pelo antigo Ministério da Aeronáutica – expressão que ainda aparece em vários artigos –, e hoje boa parte das funções regulatórias da aviação civil está com a autoridade de aviação civil.\n\n## Como a lei está organizada\n\n- **Título I** – introdução e regras de direito internacional privado (arts. 1º a 10).\n- **Título II** – espaço aéreo, tráfego aéreo e entrada e saída do país (arts. 11 a 24).\n- **Título III** – infraestrutura aeronáutica: aeródromos, proteção ao voo, segurança de voo, Registro Aeronáutico Brasileiro, investigação de acidentes, formação de pessoal, indústria e serviços auxiliares (arts. 25 a 105).\n- **Título IV** – aeronaves: nacionalidade, matrícula, aeronavegabilidade, propriedade, contratos, hipoteca e apreensão (arts. 106 a 155).\n- **Título V** – tripulação e comandante (arts. 156 a 173).\n- **Título VI** – serviços aéreos (arts. 174 a 221), em grande parte revogado em 2022.\n- **Título VII** – contrato de transporte aéreo de passageiros e de carga (arts. 222 a 245).\n- **Título VIII** – responsabilidade civil (arts. 246 a 287).\n- **Título IX** – infrações e providências administrativas (arts. 288 a 315).\n- **Título X** – prazos extintivos (arts. 316 a 321).\n- **Título XI** – disposições finais (arts. 322 a 324).\n\n## Ideias principais\n\n- **Soberania:** o Brasil exerce soberania completa e exclusiva sobre o espaço aéreo acima de seu território e mar territorial (art. 11).\n- **Infraestrutura:** o CBA define a infraestrutura aeronáutica como o conjunto de sistemas que dão segurança e eficiência à navegação aérea, como o aeroportuário e o de proteção ao voo (art. 25). A autoridade aeronáutica fixa padrões mínimos de segurança de voo (art. 66).\n- **Aeronave:** é todo aparelho manobrável em voo apto a transportar pessoas ou coisas; é bem móvel registrável (art. 106) e tem a nacionalidade do Estado em que está matriculada (art. 108). Só voa com certificado de aeronavegabilidade (art. 114). O Registro Aeronáutico Brasileiro é público, único e centralizado (art. 72).\n- **Comandante:** toda aeronave tem um comandante, responsável pela operação e segurança do voo (arts. 165 e 166).\n- **Serviços aéreos:** desde a Lei nº 14.368, de 2022 (Lei do Voo Simples), os serviços aéreos são atividades econômicas de interesse público sujeitas à regulação (art. 174-A), e sua exploração é aberta a qualquer pessoa, natural ou jurídica (art. 193-A). Segundo a Agência Senado, a lei revogou quase todo o antigo Título VI, que separava serviços públicos e privados.\n- **Passageiros:** o bilhete vale por um ano (art. 228); se o voo for cancelado, há direito a reembolso (art. 229); em atraso de mais de quatro horas, o transportador deve reacomodar o passageiro ou restituir o valor (art. 230) e arcar com alimentação e hospedagem em escalas (art. 231). O art. 232 trata do passageiro indisciplinado, permitindo à empresa deixar de vender bilhetes por até 12 meses em casos gravíssimos.\n- **Responsabilidade civil:** o transportador responde por morte ou lesão de passageiro em acidente a bordo ou no embarque e desembarque (art. 256), com limites indenizatórios previstos no Código (art. 257). Desde a Lei nº 14.034, de 2020, a indenização por dano extrapatrimonial depende da prova do prejuízo (art. 251-A). O explorador responde por danos a terceiros na superfície (art. 268).\n- **Infrações:** a autoridade pode aplicar multa, suspensão, cassação, detenção e interdição de aeronaves, entre outras providências (art. 289).\n- **Prazos:** a ação por danos a passageiros, bagagem ou carga prescreve em 2 anos (art. 317).\n\n## Para ler com atenção\n\nO CBA tem dezenas de artigos revogados, sobretudo pela Lei nº 14.368, de 2022. Ao estudar um tema, confira sempre se o artigo ainda está em vigor e se recebeu nova redação, e lembre que muitos detalhes operacionais estão em regulamentos da autoridade de aviação civil.",
+  "pontos": [
+    {
+      "titulo": "Soberania sobre o espaço aéreo",
+      "arts": [
+        "11"
+      ]
+    },
+    {
+      "titulo": "Infraestrutura e segurança de voo",
+      "arts": [
+        "25",
+        "66"
+      ]
+    },
+    {
+      "titulo": "Registro Aeronáutico Brasileiro",
+      "arts": [
+        "72"
+      ]
+    },
+    {
+      "titulo": "Conceito e nacionalidade da aeronave",
+      "arts": [
+        "106",
+        "108"
+      ]
+    },
+    {
+      "titulo": "Certificado de aeronavegabilidade",
+      "arts": [
+        "114"
+      ]
+    },
+    {
+      "titulo": "Comandante da aeronave",
+      "arts": [
+        "165",
+        "166"
+      ]
+    },
+    {
+      "titulo": "Serviços aéreos após o Voo Simples",
+      "arts": [
+        "174-A",
+        "193-A"
+      ]
+    },
+    {
+      "titulo": "Bilhete, cancelamento e atrasos",
+      "arts": [
+        "228",
+        "229",
+        "230",
+        "231"
+      ]
+    },
+    {
+      "titulo": "Passageiro indisciplinado",
+      "arts": [
+        "232"
+      ]
+    },
+    {
+      "titulo": "Responsabilidade por dano a passageiro",
+      "arts": [
+        "251-A",
+        "256",
+        "257"
+      ]
+    },
+    {
+      "titulo": "Danos a terceiros na superfície",
+      "arts": [
+        "268"
+      ]
+    },
+    {
+      "titulo": "Prazo de 2 anos para ações",
+      "arts": [
+        "317"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l7565compilado.htm",
+    "https://www12.senado.leg.br/noticias/materias/2022/06/15/bolsonaro-veta-despacho-gratuito-de-bagagem-aprovado-pelo-senado"
+  ]
+}

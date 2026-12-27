@@ -1,0 +1,87 @@
+{
+  "id": "lei-10257-2001",
+  "resumo": "Regulamenta os arts. 182 e 183 da Constituição, fixando as diretrizes gerais da política urbana, os instrumentos que os Municípios podem usar para garantir a função social da cidade e da propriedade e as regras do plano diretor.",
+  "texto": "## Para que serve\n\nA Constituição de 1988 dedicou um capítulo à política urbana: o art. 182 entrega aos Municípios o desenvolvimento urbano e condiciona a função social da propriedade ao plano diretor, e o art. 183 cria a usucapião urbana de até 250 m². A Lei nº 10.257, de 2001, denominada **Estatuto da Cidade**, regulamenta esses artigos (art. 1º). Originada do PL 5.788/1990, segundo o registro da Câmara dos Deputados, foi sancionada em 10 de julho de 2001 com vetos parciais. Suas normas são de ordem pública e interesse social e regulam o uso da propriedade urbana em favor do bem coletivo, da segurança, do bem-estar e do equilíbrio ambiental (art. 1º, parágrafo único).\n\n## Como a lei está organizada\n\n- **Capítulo I** – diretrizes gerais da política urbana (arts. 1º a 3º).\n- **Capítulo II** – instrumentos da política urbana (arts. 4º a 38), em doze seções: parcelamento e edificação compulsórios, IPTU progressivo, desapropriação com títulos, usucapião especial urbana, concessão de uso especial para moradia (seção vetada), direito de superfície, preempção, outorga onerosa, operações urbanas consorciadas, transferência do direito de construir e estudo de impacto de vizinhança.\n- **Capítulo III** – plano diretor (arts. 39 a 42-B).\n- **Capítulo IV** – gestão democrática da cidade (arts. 43 a 45).\n- **Capítulo V** – disposições gerais (arts. 46 a 58).\n\n## Ideias principais\n\n- **Funções sociais da cidade:** a política urbana busca ordenar o desenvolvimento das funções sociais da cidade e da propriedade, com diretrizes como o direito a cidades sustentáveis (terra, moradia, saneamento, transporte, trabalho e lazer), a gestão democrática e a justa distribuição dos benefícios e ônus da urbanização (art. 2º).\n- **Função social da propriedade:** a propriedade urbana cumpre sua função social quando atende às exigências de ordenação da cidade expressas no plano diretor (art. 39).\n- **Combate ao imóvel ocioso:** lei municipal, para área incluída no plano diretor, pode impor o parcelamento, a edificação ou a utilização compulsórios do solo não edificado, subutilizado ou não utilizado (art. 5º). Se o proprietário não cumprir, aplica-se o IPTU progressivo no tempo, com alíquota que pode dobrar a cada ano até 15% (art. 7º); após cinco anos, o Município pode desapropriar pagando com títulos da dívida pública (art. 8º).\n- **Usucapião especial urbana:** quem possui como sua área urbana de até 250 m² por cinco anos, sem oposição, usando-a como moradia e sem ter outro imóvel, adquire a propriedade (art. 9º). A modalidade coletiva, para núcleos urbanos informais, teve a redação dada pela Lei nº 13.465, de 2017 (art. 10).\n- **Outros instrumentos:** direito de superfície (art. 21); direito de preempção, que dá ao Município preferência na compra de imóveis em áreas definidas (art. 25); outorga onerosa, que permite construir acima do coeficiente básico mediante contrapartida (art. 28); operações urbanas consorciadas (art. 32); transferência do direito de construir (art. 35); e estudo de impacto de vizinhança (art. 36).\n- **Plano diretor:** aprovado por lei municipal, é o instrumento básico da política urbana, deve abranger todo o território do Município, ser revisto ao menos a cada dez anos e ser elaborado com audiências públicas (art. 40). É obrigatório, entre outros casos, para cidades com mais de 20 mil habitantes, integrantes de regiões metropolitanas ou que queiram usar os instrumentos do art. 182, § 4º, da Constituição (art. 41).\n- **Gestão democrática:** órgãos colegiados, debates, audiências, conferências e iniciativa popular de projetos (art. 43).\n- **Responsabilização:** o Prefeito pode responder por improbidade administrativa em hipóteses ligadas ao descumprimento do Estatuto (art. 52).\n\n## Mudanças visíveis no texto\n\nA Lei nº 12.608, de 2012, incluiu os arts. 42-A e 42-B, com exigências para Municípios em áreas sujeitas a deslizamentos e inundações e para a ampliação do perímetro urbano. A Lei nº 13.089, de 2015 (Estatuto da Metrópole), incluiu o art. 34-A, e o Estatuto da Pessoa com Deficiência acrescentou o plano de rotas acessíveis (art. 41, § 3º).",
+  "pontos": [
+    {
+      "titulo": "Objetivo e diretrizes da política urbana",
+      "arts": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "titulo": "Lista de instrumentos",
+      "arts": [
+        "4"
+      ]
+    },
+    {
+      "titulo": "Imóvel ocioso: compulsórios, IPTU progressivo e desapropriação",
+      "arts": [
+        "5",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "titulo": "Usucapião especial urbana",
+      "arts": [
+        "9",
+        "10"
+      ]
+    },
+    {
+      "titulo": "Direito de superfície",
+      "arts": [
+        "21"
+      ]
+    },
+    {
+      "titulo": "Direito de preempção",
+      "arts": [
+        "25"
+      ]
+    },
+    {
+      "titulo": "Outorga onerosa do direito de construir",
+      "arts": [
+        "28"
+      ]
+    },
+    {
+      "titulo": "Operações urbanas consorciadas",
+      "arts": [
+        "32"
+      ]
+    },
+    {
+      "titulo": "Estudo de impacto de vizinhança",
+      "arts": [
+        "36"
+      ]
+    },
+    {
+      "titulo": "Função social e plano diretor",
+      "arts": [
+        "39",
+        "40",
+        "41"
+      ]
+    },
+    {
+      "titulo": "Gestão democrática da cidade",
+      "arts": [
+        "43"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257.htm",
+    "https://www2.camara.leg.br/legin/fed/lei/2001/lei-10257-10-julho-2001-327901-norma-pl.html"
+  ]
+}

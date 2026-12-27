@@ -1,0 +1,93 @@
+{
+  "id": "lei-9099-1995",
+  "resumo": "Cria e regula os Juizados Especiais Cíveis e Criminais dos Estados e do Distrito Federal, voltados a causas cíveis de menor complexidade e a infrações penais de menor potencial ofensivo, com processo simples, rápido e centrado no acordo.",
+  "texto": "## Para que serve\n\nA Lei nº 9.099, de 1995, organiza os Juizados Especiais, órgãos da Justiça comum criados pela União (no Distrito Federal e nos Territórios) e pelos Estados para conciliar, julgar e executar causas mais simples (art. 1º). Ela substituiu o antigo modelo dos Juizados de Pequenas Causas, revogando expressamente a Lei nº 7.244, de 1984 (art. 97). A ideia central é aproximar a Justiça do cidadão: o processo deve seguir a oralidade, a simplicidade, a informalidade, a economia processual e a celeridade, buscando sempre que possível a conciliação ou a transação (art. 2º).\n\n## Como a lei está organizada\n\n- **Capítulo I** – disposições gerais (arts. 1º e 2º).\n- **Capítulo II – Juizados Especiais Cíveis** (arts. 3º a 59): competência, juízes, conciliadores e juízes leigos, partes, pedido, citações, revelia, conciliação e arbitragem, audiência, provas, sentença, recursos, execução e despesas.\n- **Capítulo III – Juizados Especiais Criminais** (arts. 60 a 92): competência, fase preliminar, procedimento sumariíssimo, execução e disposições finais, incluindo a suspensão condicional do processo.\n- **Capítulo IV** – disposições finais comuns (arts. 93 a 97).\n\n## Ideias principais – parte cível\n\n- **Competência:** causas de até 40 salários mínimos, além de outras hipóteses listadas, como a ação de despejo para uso próprio (art. 3º). Quem escolhe o Juizado com causa de valor maior renuncia ao que exceder o limite, salvo conciliação.\n- **Quem pode ser parte:** podem propor ação pessoas físicas capazes, microempreendedores individuais, microempresas e empresas de pequeno porte, entre outros; não podem ser partes, por exemplo, o incapaz, o preso e as pessoas jurídicas de direito público (art. 8º).\n- **Advogado:** até 20 salários mínimos, a parte pode comparecer sozinha; acima disso, a assistência de advogado é obrigatória (art. 9º). No recurso, o advogado é sempre exigido (art. 41).\n- **Pedido simples:** a ação pode começar por pedido escrito ou oral na secretaria do Juizado (art. 14).\n- **Prazos em dias úteis:** incluído pela Lei nº 13.728, de 2018 (art. 12-A).\n- **Revelia:** se o réu não comparece, presumem-se verdadeiros os fatos alegados, salvo convicção contrária do juiz (art. 20). A Lei nº 13.994, de 2020, passou a prever conciliação não presencial, por videoconferência (arts. 22 e 23).\n- **Custos:** em primeiro grau não se pagam custas, e a sentença não condena em honorários, salvo má-fé; quem recorre e perde paga custas e honorários (arts. 54 e 55).\n- **Recurso:** é julgado por uma turma de três juízes de primeiro grau (art. 41).\n\n## Ideias principais – parte criminal\n\n- **Infração de menor potencial ofensivo:** contravenções e crimes com pena máxima de até 2 anos (art. 61).\n- **Termo circunstanciado:** em vez do inquérito, a polícia lavra um termo e encaminha as partes ao Juizado; quem se compromete a comparecer não é preso em flagrante nem paga fiança (art. 69).\n- **Composição civil e transação penal:** na audiência preliminar, busca-se o acordo sobre os danos e, não havendo, o Ministério Público pode propor pena restritiva de direitos ou multa imediata (arts. 72, 74 e 76).\n- **Representação:** lesão corporal leve e lesão culposa passam a depender de representação da vítima (art. 88).\n- **Suspensão condicional do processo:** para crimes com pena mínima de até 1 ano, o processo pode ser suspenso por 2 a 4 anos, sob condições (art. 89).\n\n## Contexto\n\nGuias de tribunais, como o do TJDFT, costumam lembrar, na prática, que até 20 salários mínimos não é preciso contratar advogado e que o acesso inicial é gratuito, regras que vêm diretamente dos arts. 9º e 54. Os Juizados Federais e os da Fazenda Pública têm leis próprias e não estão regulados aqui.",
+  "pontos": [
+    {
+      "titulo": "Princípios do processo nos Juizados",
+      "arts": [
+        "2"
+      ]
+    },
+    {
+      "titulo": "Competência e limite de 40 salários mínimos",
+      "arts": [
+        "3"
+      ]
+    },
+    {
+      "titulo": "Quem pode e quem não pode ser parte",
+      "arts": [
+        "8"
+      ]
+    },
+    {
+      "titulo": "Quando o advogado é obrigatório",
+      "arts": [
+        "9",
+        "41"
+      ]
+    },
+    {
+      "titulo": "Pedido escrito ou oral",
+      "arts": [
+        "14"
+      ]
+    },
+    {
+      "titulo": "Prazos contados em dias úteis",
+      "arts": [
+        "12-A"
+      ]
+    },
+    {
+      "titulo": "Revelia e conciliação por videoconferência",
+      "arts": [
+        "20",
+        "22",
+        "23"
+      ]
+    },
+    {
+      "titulo": "Custas e honorários",
+      "arts": [
+        "54",
+        "55"
+      ]
+    },
+    {
+      "titulo": "Infração de menor potencial ofensivo",
+      "arts": [
+        "61"
+      ]
+    },
+    {
+      "titulo": "Termo circunstanciado e ausência de flagrante",
+      "arts": [
+        "69"
+      ]
+    },
+    {
+      "titulo": "Composição dos danos e transação penal",
+      "arts": [
+        "72",
+        "74",
+        "76"
+      ]
+    },
+    {
+      "titulo": "Suspensão condicional do processo",
+      "arts": [
+        "89"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+    "https://www.tjdft.jus.br/informacoes/juizados-especiais/juizados-civeis"
+  ]
+}

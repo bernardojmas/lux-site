@@ -1,0 +1,30 @@
+{
+  "id": "clt",
+  "resumo": "A Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452/1943) regula a relação de emprego no setor privado: contrato, jornada, salário, férias, rescisão, sindicatos, negociação coletiva e o processo na Justiça do Trabalho.",
+  "texto": "## Para que serve\n\nA CLT é a principal lei sobre o trabalho com carteira assinada. Ela define quem é empregado e quem é empregador, quais direitos mínimos todo contrato deve respeitar e como os conflitos são resolvidos na Justiça do Trabalho. Servidores públicos estatutários, por exemplo, não são regidos por ela (art. 7º).\n\nA CLT foi aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, assinado por Getúlio Vargas durante o Estado Novo, quando o Congresso estava fechado. Como o nome indica, é uma **consolidação**: reuniu em um só texto a legislação trabalhista que vinha sendo editada desde as décadas anteriores. Muitas de suas garantias foram depois elevadas a direitos sociais pela Constituição de 1988 (art. 7º da CF).\n\n## Como está organizada\n\n- **Título I – Introdução** (arts. 1º a 12): conceitos básicos.\n- **Título II – Normas gerais de tutela do trabalho**: identificação profissional (carteira de trabalho), duração do trabalho, teletrabalho (arts. 75-A e seguintes), salário mínimo, férias e segurança e medicina do trabalho.\n- **Título II-A – Dano extrapatrimonial** (arts. 223-A a 223-G).\n- **Título III – Normas especiais**: regras para profissões específicas e proteção do trabalho da mulher e do menor.\n- **Título IV – Contrato individual de trabalho** (arts. 442 a 510): remuneração, alteração, suspensão, rescisão, aviso prévio e estabilidade. O **Título IV-A** trata da comissão de representantes dos empregados.\n- **Títulos V e VI – Organização sindical e convenções coletivas** (arts. 511 a 625); o **VI-A** trata das comissões de conciliação prévia.\n- **Títulos VII a X – Fiscalização, Justiça do Trabalho, Ministério Público do Trabalho e processo judiciário do trabalho** (arts. 626 a 910).\n\n## Ideias centrais\n\n- **Relação de emprego.** Empregador é quem assume os riscos da atividade e dirige a prestação de serviço (art. 2º); empregado é a pessoa física que trabalha de forma não eventual, sob dependência e mediante salário (art. 3º). Atos destinados a fraudar a CLT são nulos (art. 9º).\n- **Jornada.** A duração normal é de até 8 horas por dia (art. 58), com até 2 horas extras (art. 59) e intervalo mínimo de 1 hora para jornadas acima de 6 horas (art. 71).\n- **Férias.** Todo empregado tem direito a férias anuais remuneradas (art. 129), em proporção que depende das faltas (art. 130).\n- **Salário e igualdade.** A remuneração inclui salário e gorjetas (art. 457). Trabalho de igual valor na mesma função e no mesmo estabelecimento deve receber igual salário, sem distinção de sexo, etnia, nacionalidade ou idade (art. 461).\n- **Alterações do contrato.** Só valem por mútuo consentimento e se não prejudicarem o empregado (art. 468).\n- **Fim do contrato.** O art. 477 trata das verbas e prazos da rescisão; o art. 482 lista as justas causas para dispensa pelo empregador, e o art. 483, as faltas do empregador que permitem ao empregado romper o contrato. O aviso prévio está no art. 487.\n- **Negociação coletiva.** Convenções e acordos coletivos prevalecem sobre a lei nos temas listados no art. 611-A (como banco de horas e intervalo), mas não podem suprimir ou reduzir os direitos listados no art. 611-B.\n- **Contribuição sindical.** O desconto depende de autorização prévia e expressa do trabalhador (arts. 578 e 579).\n\n## Mudanças recentes visíveis no texto\n\nA Lei nº 13.467, de 2017 (reforma trabalhista), é a alteração mais ampla registrada nas notas. Entre outros pontos, ela incluiu o contrato de trabalho intermitente (arts. 443 e 452-A), as regras sobre dano extrapatrimonial (arts. 223-A a 223-G), a extinção do contrato por acordo entre as partes (art. 484-A), a prevalência do negociado sobre o legislado (art. 611-A), os honorários de sucumbência no processo do trabalho (art. 791-A) e a homologação de acordo extrajudicial (art. 855-B). As notas registram decisões do STF sobre alguns desses dispositivos (por exemplo, \"Vide ADI\" nos arts. 223-G e 791-A). A Lei nº 14.442, de 2022, redefiniu o teletrabalho (art. 75-B), e a Lei nº 14.611, de 2023, alterou a regra de igualdade salarial do art. 461.",
+  "pontos": [
+    {"titulo": "Empregado e empregador", "arts": ["2", "3"]},
+    {"titulo": "Nulidade de atos que fraudam a CLT", "arts": ["9"]},
+    {"titulo": "Carteira de trabalho", "arts": ["29"]},
+    {"titulo": "Jornada, horas extras e intervalo", "arts": ["58", "59", "71"]},
+    {"titulo": "Teletrabalho", "arts": ["75-A", "75-B"]},
+    {"titulo": "Férias", "arts": ["129", "130"]},
+    {"titulo": "Dano extrapatrimonial", "arts": ["223-A", "223-G"]},
+    {"titulo": "Contrato e trabalho intermitente", "arts": ["442", "443", "452-A"]},
+    {"titulo": "Remuneração e igualdade salarial", "arts": ["457", "461"]},
+    {"titulo": "Alteração do contrato", "arts": ["468"]},
+    {"titulo": "Rescisão, justa causa e aviso prévio", "arts": ["477", "482", "483", "484-A", "487"]},
+    {"titulo": "Negociado sobre o legislado", "arts": ["611-A", "611-B"]},
+    {"titulo": "Contribuição sindical", "arts": ["578", "579"]},
+    {"titulo": "Processo do trabalho", "arts": ["840", "791-A", "855-B"]}
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+    "https://www12.senado.leg.br/noticias/infomaterias/2023/04/clt-chega-aos-80-anos-com-direitos-do-trabalhador-sob-disputa",
+    "https://www.camara.leg.br/noticias/518847-SEM-VETOS,-REFORMA-TRABALHISTA-E-SANCIONADA-POR-TEMER"
+  ]
+}

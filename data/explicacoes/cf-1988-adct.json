@@ -1,0 +1,111 @@
+{
+  "id": "cf-1988-adct",
+  "resumo": "O Ato das Disposições Constitucionais Transitórias (ADCT) reúne as regras temporárias e de transição da Constituição de 1988: da passagem para a nova ordem em 1988 até regimes especiais criados por emendas, como o pagamento de precatórios e a transição da reforma tributária.",
+  "texto": "## Para que serve\n\nToda nova Constituição precisa resolver o que acontece com situações que já existiam quando ela começa a valer, e às vezes precisa adiar ou escalonar a aplicação de suas regras. O ADCT é a parte da Constituição que faz isso. Foi promulgado com ela, em 5 de outubro de 1988, e tem a mesma hierarquia das normas constitucionais.\n\nMuitos artigos já cumpriram sua função e hoje têm valor sobretudo histórico, como os que marcaram datas de 1988 a 1993. Outros foram acrescentados depois por emendas constitucionais, que passaram a usar o ADCT para criar regimes temporários, com prazo de validade. Por isso ele continua crescendo: os artigos vão além do 140, vários deles incluídos nos últimos anos, enquanto outros já foram revogados.\n\n## Como está organizado\n\nDiferentemente do corpo da Constituição, o ADCT não é dividido em títulos ou capítulos: é uma sequência numerada de artigos. Na prática, eles podem ser agrupados por tema:\n\n- **Transição política de 1988** (arts. 1º a 6º, 11): compromisso das autoridades com a nova Constituição, plebiscito sobre forma e sistema de governo, revisão constitucional após cinco anos, mandatos em curso e prazo para os Estados elaborarem suas constituições.\n- **Anistia e direitos políticos** (arts. 8º e 9º).\n- **Reorganização territorial** (arts. 13 a 15): criação do Tocantins, transformação de Roraima e Amapá em Estados e extinção do Território de Fernando de Noronha.\n- **Instituições e servidores** (arts. 17 a 29): situação de servidores, instalação do Superior Tribunal de Justiça, funcionamento do Ministério Público e da advocacia pública até as leis definitivas.\n- **Economia, tributos e finanças**: entrada em vigor do novo sistema tributário (art. 34), Zona Franca de Manaus (arts. 40, 92 e 92-A), fundos e desvinculação de receitas (art. 76), Fundo de Combate e Erradicação da Pobreza (arts. 79 e 80).\n- **Precatórios** (arts. 33, 78, 97, 101 e seguintes): regimes especiais para o pagamento de dívidas judiciais do poder público.\n- **Temas sociais**: prazo para o Congresso elaborar o código de defesa do consumidor (art. 48) e reconhecimento da propriedade das terras ocupadas por remanescentes de quilombos (art. 68).\n- **Transição da reforma tributária** (arts. 124 a 135 e seguintes), incluída pela EC nº 132, de 2023.\n\n## Ideias centrais\n\n- **Normas de transição têm prazo.** Muitos artigos indicam expressamente até quando valem, por exemplo \"até 31 de dezembro de 2032\" no art. 76 ou \"até 31 de dezembro de 2029\" no art. 101. Ao ler o ADCT, é essencial verificar se o prazo ainda está em curso.\n- **Escolhas de 1988.** O art. 2º previu o plebiscito de 1993 sobre república ou monarquia e parlamentarismo ou presidencialismo; o art. 3º previu uma revisão constitucional cinco anos após a promulgação, em sessão unicameral e por maioria absoluta.\n- **Direitos reconhecidos de forma permanente.** Alguns dispositivos, mesmo estando nas disposições transitórias, garantem direitos duradouros, como o título de propriedade às comunidades quilombolas (art. 68) e a anistia política (art. 8º).\n- **Precatórios.** Emendas sucessivas criaram regimes especiais para que Estados, Distrito Federal e Municípios em atraso quitassem seus precatórios. O art. 101 prevê a quitação até 31 de dezembro de 2029 para os entes que estavam em mora em 25 de março de 2015, e o art. 107-A fixa um limite anual para essas despesas até o fim de 2026.\n- **Reforma tributária.** O art. 124 anuncia que a transição para o imposto sobre bens e serviços (art. 156-A da Constituição) e para a contribuição do art. 195, V, seguirá os arts. 125 a 133. O ADCT define alíquotas de teste em 2026 (art. 125) e a partir de 2027 (art. 126), a redução gradual do ICMS e do ISS de 2029 a 2032 (art. 128) e sua extinção a partir de 2033 (art. 129).\n\n## Mudanças recentes visíveis no texto\n\nAs emendas mais recentes continuam acrescentando artigos ao final do ADCT. O art. 140, incluído pela EC nº 142, de 2026, por exemplo, destina parte do superávit do Fundo Social a fundos de segurança pública, de forma escalonada a partir de 2027. O texto compilado também marca como revogada a maior parte dos arts. 106 a 114 (permanecem, por exemplo, os arts. 107-A e 113).",
+  "pontos": [
+    {
+      "titulo": "Compromisso com a Constituição e plebiscito de 1993",
+      "arts": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "titulo": "Revisão constitucional",
+      "arts": [
+        "3"
+      ]
+    },
+    {
+      "titulo": "Anistia política",
+      "arts": [
+        "8"
+      ]
+    },
+    {
+      "titulo": "Constituições estaduais",
+      "arts": [
+        "11"
+      ]
+    },
+    {
+      "titulo": "Novos Estados e Territórios",
+      "arts": [
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "titulo": "Instalação do STJ",
+      "arts": [
+        "27"
+      ]
+    },
+    {
+      "titulo": "Entrada em vigor do sistema tributário",
+      "arts": [
+        "34"
+      ]
+    },
+    {
+      "titulo": "Zona Franca de Manaus",
+      "arts": [
+        "40",
+        "92",
+        "92-A"
+      ]
+    },
+    {
+      "titulo": "Código de defesa do consumidor",
+      "arts": [
+        "48"
+      ]
+    },
+    {
+      "titulo": "Terras de comunidades quilombolas",
+      "arts": [
+        "68"
+      ]
+    },
+    {
+      "titulo": "Desvinculação de receitas da União",
+      "arts": [
+        "76"
+      ]
+    },
+    {
+      "titulo": "Fundo de Combate à Pobreza",
+      "arts": [
+        "79",
+        "80"
+      ]
+    },
+    {
+      "titulo": "Regimes especiais de precatórios",
+      "arts": [
+        "97",
+        "101",
+        "107-A"
+      ]
+    },
+    {
+      "titulo": "Transição da reforma tributária",
+      "arts": [
+        "124",
+        "125",
+        "126",
+        "128",
+        "129"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "https://legis.senado.leg.br/norma/604119"
+  ]
+}

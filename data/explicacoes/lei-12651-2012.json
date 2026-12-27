@@ -1,0 +1,101 @@
+{
+  "id": "lei-12651-2012",
+  "resumo": "O Código Florestal (Lei nº 12.651/2012) estabelece as regras de proteção da vegetação nativa: Áreas de Preservação Permanente, Reserva Legal, Cadastro Ambiental Rural, exploração florestal, uso do fogo e regularização de áreas desmatadas até 2008.",
+  "texto": "## Para que serve\n\nO Código Florestal diz quanto da vegetação nativa deve ser mantido em cada imóvel, rural ou urbano, e em que condições ela pode ser suprimida ou explorada. Seu ponto de partida é que florestas e demais formas de vegetação nativa são bens de interesse comum a todos os habitantes do país, e o direito de propriedade é exercido com as limitações da lei (art. 2º).\n\nA lei foi sancionada em 25 de maio de 2012, com vetos, e no mesmo dia foi editada uma medida provisória que alterou vários pontos; ela foi convertida na Lei nº 12.727, de 2012, que deu nova redação a muitos artigos (é por isso que o art. 1º aparece como vetado e o objetivo da lei está no art. 1º-A). O código revogou o Código Florestal de 1965 (Lei nº 4.771) e a Medida Provisória nº 2.166-67, de 2001 (art. 83).\n\n## Como está organizado\n\n- **Capítulo I – Disposições gerais** (arts. 1º-A a 3º): objetivos, princípios e definições.\n- **Capítulo II – Áreas de Preservação Permanente** (arts. 4º a 9º): delimitação e regime de proteção.\n- **Capítulo III – Áreas de uso restrito** (pantanais e encostas) e **III-A – Zona Costeira** (apicuns e salgados).\n- **Capítulo IV – Reserva Legal** (arts. 12 a 25): delimitação, regime de proteção e áreas verdes urbanas.\n- **Capítulos V a XII**: supressão de vegetação, Cadastro Ambiental Rural, exploração florestal, origem dos produtos, uso do fogo, incentivos à preservação, controle do desmatamento e agricultura familiar.\n- **Capítulo XIII – Disposições transitórias** (arts. 59 a 68): regularização ambiental e áreas consolidadas.\n- **Capítulo XIV – Disposições complementares e finais**.\n\n## Ideias centrais\n\n- **Área de Preservação Permanente (APP).** São áreas protegidas pela sua função ambiental, como faixas ao longo de rios, entorno de lagos e nascentes, encostas íngremes e topos de morro (art. 4º). Ao longo dos rios, a faixa varia de 30 a 500 metros conforme a largura do curso d'água. A vegetação da APP deve ser mantida pelo proprietário ou ocupante (art. 7º), e só pode ser suprimida em casos de utilidade pública, interesse social ou baixo impacto ambiental (art. 8º).\n- **Reserva Legal.** Todo imóvel rural deve manter uma parte com vegetação nativa: na Amazônia Legal, 80% em áreas de floresta, 35% em cerrado e 20% em campos gerais; nas demais regiões, 20% (art. 12). Em certas condições, a APP pode ser computada no cálculo da Reserva Legal (art. 15). A Reserva Legal deve ser conservada (art. 17) e registrada no CAR (art. 18).\n- **Cadastro Ambiental Rural (CAR).** É um registro público eletrônico nacional, obrigatório para todos os imóveis rurais, que reúne as informações ambientais das propriedades (art. 29). A supressão de vegetação para uso alternativo do solo depende de inscrição no CAR e de autorização prévia do órgão ambiental (art. 26), e o crédito agrícola passou a exigir inscrição no CAR (art. 78-A).\n- **Exploração florestal e origem dos produtos.** A exploração de florestas nativas depende de licenciamento e de plano de manejo florestal sustentável (art. 31), e a origem da madeira e do carvão é controlada por sistema nacional (art. 35).\n- **Fogo.** O uso de fogo na vegetação é proibido, salvo nas situações previstas (art. 38).\n- **Instrumentos econômicos.** O código autoriza programa de apoio e incentivo à conservação (art. 41) e cria a Cota de Reserva Ambiental, título que representa área com vegetação nativa (art. 44).\n- **Regularização e áreas consolidadas.** A União, os Estados e o DF devem implantar Programas de Regularização Ambiental (art. 59). Em APP, é permitida a continuidade de certas atividades em áreas rurais consolidadas até 22 de julho de 2008, com regras de recomposição (art. 61-A). Imóveis com Reserva Legal abaixo do mínimo nessa data podem regularizar-se por recomposição, regeneração ou compensação (art. 66), e há regra própria para imóveis de até quatro módulos fiscais (art. 67).\n\n## Mudanças recentes visíveis no texto\n\nAs notas registram alterações posteriores, como a Lei nº 14.285, de 2021, nos arts. 3º e 4º (APPs em áreas urbanas consolidadas), e a Lei nº 14.595, de 2023, nos arts. 29 e 59 (CAR e regularização ambiental).",
+  "pontos": [
+    {
+      "titulo": "Objetivo e princípios",
+      "arts": [
+        "1-A",
+        "2"
+      ]
+    },
+    {
+      "titulo": "Definições",
+      "arts": [
+        "3"
+      ]
+    },
+    {
+      "titulo": "Áreas de Preservação Permanente",
+      "arts": [
+        "4",
+        "6"
+      ]
+    },
+    {
+      "titulo": "Regime de proteção das APPs",
+      "arts": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "titulo": "Áreas de uso restrito e Zona Costeira",
+      "arts": [
+        "10",
+        "11",
+        "11-A"
+      ]
+    },
+    {
+      "titulo": "Reserva Legal: percentuais e cômputo da APP",
+      "arts": [
+        "12",
+        "15"
+      ]
+    },
+    {
+      "titulo": "Conservação e registro da Reserva Legal",
+      "arts": [
+        "17",
+        "18"
+      ]
+    },
+    {
+      "titulo": "Cadastro Ambiental Rural e supressão de vegetação",
+      "arts": [
+        "26",
+        "29",
+        "78-A"
+      ]
+    },
+    {
+      "titulo": "Exploração florestal e origem dos produtos",
+      "arts": [
+        "31",
+        "35"
+      ]
+    },
+    {
+      "titulo": "Proibição do uso de fogo",
+      "arts": [
+        "38"
+      ]
+    },
+    {
+      "titulo": "Incentivos e Cota de Reserva Ambiental",
+      "arts": [
+        "41",
+        "44"
+      ]
+    },
+    {
+      "titulo": "Regularização ambiental e áreas consolidadas",
+      "arts": [
+        "59",
+        "61-A",
+        "66",
+        "67"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651compilado.htm",
+    "https://www12.senado.leg.br/noticias/materias/2012/08/06/o-que-ja-vale-e-o-que-ainda-pode-mudar-na-lei-florestal"
+  ]
+}

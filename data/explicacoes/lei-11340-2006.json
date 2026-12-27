@@ -1,0 +1,92 @@
+{
+  "id": "lei-11340-2006",
+  "resumo": "Cria mecanismos para prevenir e coibir a violência doméstica e familiar contra a mulher, definindo suas formas, a rede de atendimento, as medidas protetivas de urgência e regras próprias de processo.",
+  "texto": "## Para que serve\n\nA Lei nº 11.340, de 2006, conhecida como Lei Maria da Penha, cumpre o dever do Estado de coibir a violência no âmbito das relações familiares (art. 226, § 8º, da Constituição) e aplica tratados como a Convenção de Belém do Pará (art. 1º). O nome popular homenageia Maria da Penha Maia Fernandes, que ficou paraplégica após tentativa de homicídio praticada pelo então marido e levou o caso à Comissão Interamericana de Direitos Humanos, que responsabilizou o Brasil e recomendou mudanças na legislação. Segundo a Agência Senado, esse nome nunca constou do texto da lei. A lei afirma que essa violência é uma forma de violação dos direitos humanos (art. 6º).\n\n## Como a lei está organizada\n\n- **Título I** – disposições preliminares (arts. 1º a 4º).\n- **Título II** – conceito e formas de violência doméstica e familiar (arts. 5º a 7º).\n- **Título III** – assistência à mulher: prevenção integrada, atendimento na saúde e na segurança pública e atendimento policial (arts. 8º a 12-D).\n- **Título IV** – procedimentos: regras gerais, medidas protetivas de urgência, atuação do Ministério Público e assistência judiciária (arts. 13 a 28).\n- **Títulos V a VII** – equipe multidisciplinar, disposições transitórias e finais (arts. 29 a 46).\n\n## Ideias principais\n\n- **O que é violência doméstica e familiar:** ação ou omissão baseada no gênero que cause morte, lesão, sofrimento ou dano à mulher, no âmbito da unidade doméstica, da família ou de qualquer relação íntima de afeto, mesmo sem coabitação; essas relações independem de orientação sexual (art. 5º).\n- **Formas de violência:** física, psicológica, sexual, patrimonial e moral; o texto atual inclui também a violência vicária, praticada contra filhos, parentes ou pessoas próximas para atingir a mulher (art. 7º).\n- **Atendimento:** a assistência é prioritária no SUS e no Susp (art. 9º); a mulher tem direito a atendimento policial e pericial especializado, preferencialmente por servidoras capacitadas (art. 10-A), e a autoridade policial tem deveres específicos, como garantir proteção e encaminhar a vítima (art. 11).\n- **Afastamento imediato do agressor:** havendo risco atual ou iminente, o agressor é afastado do lar pelo juiz ou, em municípios sem comarca, pelo delegado ou policial, com comunicação ao juiz em 24 horas (art. 12-C).\n- **Medidas protetivas de urgência:** podem ser pedidas pela própria ofendida ou pelo Ministério Público e concedidas de imediato (art. 19), em até 48 horas após o pedido chegar ao juiz (art. 18). Desde a Lei nº 14.550, de 2023, independem de boletim de ocorrência, inquérito ou ação, e duram enquanto persistir o risco (art. 19, §§ 5º e 6º). Incluem suspensão do porte de armas, afastamento do lar, proibição de aproximação e contato, alimentos provisórios e, mais recentemente, monitoração eletrônica do agressor (art. 22), além de medidas de proteção à vítima e ao patrimônio dela (arts. 23 e 24).\n- **Descumprir medida protetiva é crime** (art. 24-A), com pena de reclusão de 2 a 5 anos na redação dada pela Lei nº 14.994, de 2024.\n- **Regras processuais:** podem ser criados Juizados de Violência Doméstica com competência cível e criminal (art. 14), onde a vítima também pode propor divórcio (art. 14-A). A renúncia à representação só é aceita em audiência perante o juiz (art. 16), não se admitem penas de cesta básica ou só multa (art. 17) e não se aplica a Lei dos Juizados Especiais (art. 41). A lei vale independentemente da motivação dos atos e da condição do ofensor ou da ofendida (art. 40-A).\n\n## Mudanças recentes visíveis no texto\n\nA lei foi alterada muitas vezes. Entre as notas do texto aparecem a Lei nº 13.505, de 2017 (atendimento policial especializado), a Lei nº 13.827, de 2019 (afastamento pelo delegado ou policial), a Lei nº 13.641, de 2018 (crime de descumprimento), a Lei nº 14.550, de 2023, e leis de 2026 que incluíram a violência vicária e a monitoração eletrônica do agressor (art. 12-D).",
+  "pontos": [
+    {
+      "titulo": "Conceito de violência doméstica e familiar",
+      "arts": [
+        "5"
+      ]
+    },
+    {
+      "titulo": "Formas de violência, incluindo a vicária",
+      "arts": [
+        "7"
+      ]
+    },
+    {
+      "titulo": "Assistência no SUS e no Susp",
+      "arts": [
+        "9"
+      ]
+    },
+    {
+      "titulo": "Atendimento policial especializado",
+      "arts": [
+        "10-A",
+        "11"
+      ]
+    },
+    {
+      "titulo": "Afastamento imediato e monitoração do agressor",
+      "arts": [
+        "12-C",
+        "12-D"
+      ]
+    },
+    {
+      "titulo": "Juizados de Violência Doméstica e divórcio",
+      "arts": [
+        "14",
+        "14-A"
+      ]
+    },
+    {
+      "titulo": "Renúncia à representação",
+      "arts": [
+        "16"
+      ]
+    },
+    {
+      "titulo": "Como pedir medidas protetivas",
+      "arts": [
+        "18",
+        "19"
+      ]
+    },
+    {
+      "titulo": "Medidas que obrigam o agressor",
+      "arts": [
+        "22"
+      ]
+    },
+    {
+      "titulo": "Proteção à vítima e ao patrimônio",
+      "arts": [
+        "23",
+        "24"
+      ]
+    },
+    {
+      "titulo": "Crime de descumprir medida protetiva",
+      "arts": [
+        "24-A"
+      ]
+    },
+    {
+      "titulo": "Afastamento da Lei dos Juizados Especiais",
+      "arts": [
+        "41"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+    "https://www12.senado.leg.br/noticias/materias/2025/08/26/aprovado-projeto-que-oficializa-o-nome-da-lei-maria-da-penha"
+  ]
+}

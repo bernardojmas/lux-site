@@ -1,0 +1,103 @@
+{
+  "id": "cdc",
+  "resumo": "O Código de Defesa do Consumidor (Lei nº 8.078/1990) protege quem compra ou usa produtos e serviços como destinatário final, definindo direitos básicos, responsabilidades do fornecedor, práticas proibidas e meios de defesa individual e coletiva.",
+  "texto": "## Para que serve\n\nO Código de Defesa do Consumidor (CDC) parte da ideia de que, na relação de consumo, o consumidor costuma ser a parte mais fraca: tem menos informação e menos poder de negociação que o fornecedor. Por isso, o código cria regras de **ordem pública e interesse social** (art. 1º), que não podem ser afastadas por contrato, para equilibrar essa relação.\n\nO próprio art. 1º explica a origem: a Constituição de 1988 mandou o Estado promover a defesa do consumidor (art. 5º, XXXII, e art. 170, V) e determinou, no art. 48 do ADCT, que o Congresso elaborasse um código. A lei foi sancionada em 11 de setembro de 1990 e, conforme o art. 118, entrou em vigor 180 dias após a publicação.\n\n## Como está organizado\n\n- **Título I – Dos direitos do consumidor** (arts. 1º a 60): conceitos, política nacional de relações de consumo, direitos básicos, qualidade e reparação de danos, práticas comerciais (oferta, publicidade, práticas abusivas, cobrança, cadastros), proteção contratual, superendividamento (Capítulo VI-A) e sanções administrativas.\n- **Título II – Das infrações penais** (arts. 61 a 80).\n- **Título III – Da defesa do consumidor em juízo** (arts. 81 a 104-C): ações individuais e coletivas, coisa julgada e conciliação no superendividamento.\n- **Títulos IV a VI**: Sistema Nacional de Defesa do Consumidor, convenção coletiva de consumo e disposições finais.\n\n## Ideias centrais\n\n- **Quem é consumidor e quem é fornecedor.** Consumidor é a pessoa física ou jurídica que adquire ou usa produto ou serviço como destinatário final (art. 2º). Fornecedor é quem desenvolve, de forma habitual, atividades como produção, comercialização ou prestação de serviços (art. 3º).\n- **Direitos básicos.** O art. 6º reúne a proteção da vida e da segurança, a informação clara, a proteção contra publicidade enganosa e cláusulas abusivas, a revisão de cláusulas desproporcionais, a reparação de danos e a facilitação da defesa, inclusive com **inversão do ônus da prova** quando o juiz considerar verossímil a alegação ou o consumidor hipossuficiente (inciso VIII).\n- **Responsabilidade sem culpa.** Fabricantes, importadores e prestadores de serviço respondem pelos danos causados por defeitos independentemente de culpa (arts. 12 e 14). Pelos vícios de qualidade ou quantidade, os fornecedores respondem solidariamente (art. 18).\n- **Prazos.** Para reclamar de vícios aparentes, o prazo é de 30 dias (produtos e serviços não duráveis) ou 90 dias (duráveis) (art. 26). A ação de reparação por danos causados por fato do produto ou do serviço prescreve em cinco anos (art. 27).\n- **Oferta e publicidade.** A oferta suficientemente precisa obriga o fornecedor (art. 30), e se ele se recusar a cumpri-la o consumidor pode exigir o cumprimento forçado, aceitar outro produto ou desfazer o contrato (art. 35). Publicidade enganosa ou abusiva é proibida (art. 37).\n- **Práticas abusivas e cobrança.** O art. 39 lista condutas vedadas, como a venda casada. Na cobrança, o consumidor não pode ser exposto ao ridículo nem ameaçado (art. 42).\n- **Contratos.** Cláusulas são interpretadas a favor do consumidor (art. 47), e as cláusulas abusivas são nulas (art. 51).\n- **Direito de arrependimento.** Em compras feitas fora do estabelecimento comercial, como pela internet ou por telefone, o consumidor pode desistir em até 7 dias (art. 49).\n- **Defesa coletiva.** Os direitos podem ser defendidos em juízo individual ou coletivamente (art. 81), por Ministério Público, União, Estados, Municípios, Distrito Federal, órgãos da administração pública e associações de defesa do consumidor (art. 82).\n\n## Mudanças recentes visíveis no texto\n\nA Lei nº 14.181, de 2021, incluiu regras sobre **superendividamento**: crédito responsável e preservação do mínimo existencial como direitos básicos (art. 6º, XI e XII), deveres de informação e vedações na oferta de crédito (arts. 54-A a 54-G) e um processo judicial de repactuação de dívidas com audiência conciliatória (arts. 104-A a 104-C).",
+  "pontos": [
+    {
+      "titulo": "Consumidor e fornecedor",
+      "arts": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "titulo": "Direitos básicos e inversão do ônus da prova",
+      "arts": [
+        "6"
+      ]
+    },
+    {
+      "titulo": "Responsabilidade por defeito do produto ou serviço",
+      "arts": [
+        "12",
+        "14"
+      ]
+    },
+    {
+      "titulo": "Vício do produto e responsabilidade solidária",
+      "arts": [
+        "18"
+      ]
+    },
+    {
+      "titulo": "Prazos para reclamar e para pedir indenização",
+      "arts": [
+        "26",
+        "27"
+      ]
+    },
+    {
+      "titulo": "Desconsideração da personalidade jurídica",
+      "arts": [
+        "28"
+      ]
+    },
+    {
+      "titulo": "Oferta vinculante e publicidade enganosa",
+      "arts": [
+        "30",
+        "35",
+        "37"
+      ]
+    },
+    {
+      "titulo": "Práticas abusivas e cobrança de dívidas",
+      "arts": [
+        "39",
+        "42"
+      ]
+    },
+    {
+      "titulo": "Cadastros e bancos de dados",
+      "arts": [
+        "43"
+      ]
+    },
+    {
+      "titulo": "Direito de arrependimento",
+      "arts": [
+        "49"
+      ]
+    },
+    {
+      "titulo": "Interpretação favorável e cláusulas abusivas",
+      "arts": [
+        "47",
+        "51"
+      ]
+    },
+    {
+      "titulo": "Superendividamento",
+      "arts": [
+        "54-A",
+        "54-C",
+        "104-A"
+      ]
+    },
+    {
+      "titulo": "Defesa coletiva do consumidor",
+      "arts": [
+        "81",
+        "82"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "https://agenciagov.ebc.com.br/noticias/202509/codigo-defesa-consumidor-35-anos-referencia-relacoes-consumo"
+  ]
+}

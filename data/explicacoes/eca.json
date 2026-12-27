@@ -1,0 +1,28 @@
+{
+  "id": "eca",
+  "resumo": "O Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) garante a proteção integral de crianças e adolescentes, definindo seus direitos, os deveres da família, da sociedade e do Estado, as medidas de proteção, o tratamento do ato infracional e o papel do Conselho Tutelar e da Justiça da Infância.",
+  "texto": "## Para que serve\n\nO ECA regulamenta o art. 227 da Constituição, que manda família, sociedade e Estado assegurarem os direitos de crianças e adolescentes com **absoluta prioridade**. Seu art. 1º resume o objetivo: a **proteção integral**. Isso significa tratar crianças e adolescentes como sujeitos de direitos, e não apenas como objeto de intervenção quando estão em \"situação irregular\", que era a lógica do antigo Código de Menores.\n\nA lei é de julho de 1990, entrou em vigor 90 dias após a publicação (art. 266) e revogou expressamente o Código de Menores de 1979 (art. 267). Sua elaboração ocorreu no mesmo período da Convenção da ONU sobre os Direitos da Criança, de 1989.\n\n## Como está organizado\n\n- **Parte Geral**: Título I – disposições preliminares (arts. 1º a 6º); Título II – direitos fundamentais (vida e saúde; liberdade, respeito e dignidade; convivência familiar e comunitária, incluindo guarda, tutela e adoção; educação, cultura, esporte e lazer; profissionalização e proteção no trabalho); Título III – prevenção.\n- **Parte Especial**: Título I – política de atendimento (a partir do art. 86); II – medidas de proteção (art. 98); III – prática de ato infracional (art. 103); IV – medidas para pais ou responsável (art. 129); V – Conselho Tutelar (art. 131); VI – acesso à Justiça, com a Justiça da Infância e da Juventude, o Ministério Público e procedimentos (art. 141); VII – crimes e infrações administrativas (art. 225).\n\n## Ideias centrais\n\n- **Quem é criança e quem é adolescente.** Criança é a pessoa até 12 anos incompletos; adolescente, entre 12 e 18 anos (art. 2º).\n- **Prioridade absoluta.** É dever de todos (família, comunidade, sociedade e poder público) garantir com absoluta prioridade os direitos à vida, saúde, educação, convivência familiar e outros (art. 4º). Nenhuma criança pode ser objeto de negligência, discriminação, exploração ou violência (art. 5º).\n- **Educação sem castigo físico.** Crianças e adolescentes têm direito de ser educados sem castigo físico ou tratamento cruel ou degradante (art. 18-A, incluído pela Lei nº 13.010, de 2014).\n- **Convivência familiar.** O direito é ser criado na própria família e, só excepcionalmente, em família substituta (art. 19), por guarda, tutela ou adoção (art. 28). Os pais têm dever de sustento, guarda e educação (art. 22).\n- **Educação e trabalho.** O direito à educação está no art. 53. É proibido qualquer trabalho a menores de 14 anos, salvo como aprendiz (art. 60).\n- **Medidas de proteção.** Quando um direito é ameaçado ou violado, a autoridade pode aplicar medidas como encaminhamento aos pais, matrícula escolar, tratamento de saúde ou acolhimento (arts. 98 e 101).\n- **Ato infracional.** É a conduta descrita como crime ou contravenção (art. 103). Menores de 18 anos são penalmente inimputáveis (art. 104). A criança recebe medidas de proteção (art. 105); o adolescente, medidas socioeducativas, que vão da advertência à internação (art. 112). A internação segue os princípios de brevidade e excepcionalidade e não pode passar de três anos (art. 121), cabendo só nas hipóteses do art. 122.\n- **Conselho Tutelar.** Órgão permanente, autônomo e não jurisdicional que zela pelos direitos da criança (art. 131). Cada município deve ter ao menos um, com cinco membros escolhidos pela população local (art. 132); suas atribuições estão no art. 136.\n- **Crimes.** O ECA tipifica crimes contra crianças e adolescentes, como a produção e a divulgação de conteúdo de violência sexual envolvendo esse público (arts. 240 e 241-A) e a corrupção de menores (art. 244-B).\n\n## Mudanças recentes visíveis no texto\n\nO estatuto é alterado com frequência. A Lei nº 13.509, de 2017, mudou regras de acolhimento e adoção (arts. 19-A, 39, 46, 50 e outros). A Lei nº 14.344, de 2022, incluiu o art. 18-B e alterou atribuições do Conselho Tutelar. A Lei nº 14.811, de 2024, mexeu em crimes do estatuto, e a Lei nº 15.487, de 2026, deu nova redação aos crimes dos arts. 240 a 241-E.",
+  "pontos": [
+    {"titulo": "Proteção integral e definição de criança e adolescente", "arts": ["1", "2", "3"]},
+    {"titulo": "Prioridade absoluta e proteção contra violência", "arts": ["4", "5"]},
+    {"titulo": "Direito à vida e à saúde", "arts": ["7"]},
+    {"titulo": "Dignidade e educação sem castigo físico", "arts": ["15", "18", "18-A"]},
+    {"titulo": "Convivência familiar e família substituta", "arts": ["19", "22", "28"]},
+    {"titulo": "Adoção", "arts": ["39"]},
+    {"titulo": "Educação e proibição do trabalho infantil", "arts": ["53", "60"]},
+    {"titulo": "Medidas de proteção", "arts": ["98", "101"]},
+    {"titulo": "Ato infracional e inimputabilidade", "arts": ["103", "104", "105", "106"]},
+    {"titulo": "Medidas socioeducativas e internação", "arts": ["112", "121", "122"]},
+    {"titulo": "Conselho Tutelar", "arts": ["131", "132", "136"]},
+    {"titulo": "Acesso à Justiça da Infância e da Juventude", "arts": ["141", "148"]},
+    {"titulo": "Crimes contra crianças e adolescentes", "arts": ["240", "241-A", "244-B"]}
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+    "https://www12.senado.leg.br/noticias/infomaterias/2025/07/eca-completa-35-anos-com-avancos-historicos-e-novos-desafios"
+  ]
+}

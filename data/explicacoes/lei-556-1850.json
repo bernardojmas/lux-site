@@ -1,0 +1,101 @@
+{
+  "id": "lei-556-1850",
+  "resumo": "Código Comercial de 1850, hoje vigente apenas na Parte Segunda, sobre o comércio marítimo: embarcações, armadores, capitão e tripulação, fretamento, câmbio marítimo, seguro marítimo, arribada, abalroação, abandono e avarias.",
+  "texto": "## O que ainda vale\n\nA Lei nº 556, de 25 de junho de 1850, foi o primeiro Código Comercial do Brasil, editado no Império. Ele tinha três partes – comércio em geral, comércio marítimo e quebras (falências) –, além de um título final sobre a administração da justiça comercial. **Hoje só a Parte Segunda, do comércio marítimo, continua em vigor**, e mesmo ela com lacunas:\n\n- A **Parte Primeira** (arts. 1º a 456), sobre comerciantes, contratos e sociedades mercantis, foi revogada pelo Código Civil de 2002, que no art. 2.045 revoga expressamente essa parte.\n- A **Parte Terceira** (arts. 797 a 913), sobre as quebras, foi substituída pela legislação falimentar: a versão da Câmara dos Deputados a registra como revogada pelo Decreto-Lei nº 7.661, de 1945, e o texto do Planalto traz remissões a esse decreto-lei. Hoje a matéria está na Lei nº 11.101, de 2005.\n- O **Título Único** final, sobre os antigos Tribunais do Comércio, aparece na versão da Câmara como revogado pelo Decreto-Lei nº 1.608, de 1939 (antigo Código de Processo Civil).\n- Dentro da Parte Segunda, os arts. 731 a 739 (naufrágio e salvados) foram revogados pela Lei nº 7.542, de 1986.\n\nAssim, o que interessa ao leitor de hoje são, em regra, os **arts. 457 a 796**. A linguagem é a da época – fala em \"súditos do Império\" e em \"Tribunal do Comércio\" –, o que exige leitura adaptada às instituições atuais.\n\n## Como a Parte Segunda está organizada\n\n- **Título I** – embarcações (arts. 457 a 483).\n- **Título II** – proprietários, compartes e caixas de navios (arts. 484 a 495).\n- **Título III** – capitães ou mestres de navio (arts. 496 a 537).\n- **Título IV** – piloto e contramestre (arts. 538 a 542).\n- **Título V** – ajuste e soldadas da tripulação (arts. 543 a 565).\n- **Título VI** – fretamentos, cartas-partidas e conhecimentos (arts. 566 a 632).\n- **Título VII** – dinheiro a risco ou câmbio marítimo (arts. 633 a 665).\n- **Título VIII** – seguros marítimos (arts. 666 a 730).\n- **Título IX** – naufrágio e salvados (arts. 731 a 739, revogados).\n- **Títulos X a XIII** – arribadas forçadas, abalroação, abandono e avarias (arts. 740 a 796).\n\n## Ideias principais\n\n- **Embarcação brasileira e registro:** o Código exige registro das embarcações de alto-mar (art. 460) e escritura pública para sua venda ou hipoteca (art. 468). Na venda, o comprador recebe a embarcação com seus encargos, ressalvados os credores privilegiados (art. 470), e as vendas judiciais seguem as regras de imóveis (art. 478).\n- **Capitão:** é o comandante da embarcação, a quem a tripulação deve obediência (art. 497); deve manter livros de bordo (art. 501), responde como depositário da carga (art. 519) e pelas perdas causadas por culpa, omissão ou imperícia (art. 529).\n- **Tripulação:** o capitão deve entregar nota com o ajuste e a soldada (art. 543); quem é despedido sem justa causa tem direito à soldada (art. 554).\n- **Fretamento:** o contrato de fretamento deve ser provado por escrito, na carta-partida (arts. 566 e 567); o conhecimento de carga tem requisitos próprios (art. 575) e é indispensável para ações entre capitão e carregadores (art. 589).\n- **Câmbio marítimo:** empréstimo em que o credor assume os riscos do mar em troca de um prêmio, com hipoteca especial sobre o bem (art. 633).\n- **Seguro marítimo:** pode ter por objeto qualquer interesse exposto a risco de mar (art. 685); a apólice tem conteúdo mínimo (art. 667), e o segurador não responde por danos causados por fato do segurado, entre outras exclusões (art. 711).\n- **Arribada forçada e abalroação:** arribada é a entrada do navio, por necessidade, em porto não previsto (art. 740); na abalroação por culpa, quem a causou paga o dano inteiro (art. 749).\n- **Abandono:** o segurado pode abandonar os bens ao segurador e pedir indenização por perda total em casos como naufrágio e presa (art. 753).\n- **Avarias:** são despesas extraordinárias e danos sofridos pelo navio ou pela carga durante a viagem (art. 761). As **avarias grossas** (comuns) são repartidas entre navio, frete e carga; as **simples** (particulares) ficam com o dono da coisa (arts. 763 e 764).",
+  "pontos": [
+    {
+      "titulo": "Registro, venda e hipoteca de embarcações",
+      "arts": [
+        "460",
+        "468",
+        "470",
+        "478"
+      ]
+    },
+    {
+      "titulo": "Capitão: comando e livros de bordo",
+      "arts": [
+        "497",
+        "501"
+      ]
+    },
+    {
+      "titulo": "Responsabilidade do capitão",
+      "arts": [
+        "519",
+        "529"
+      ]
+    },
+    {
+      "titulo": "Ajuste e soldadas da tripulação",
+      "arts": [
+        "543",
+        "554"
+      ]
+    },
+    {
+      "titulo": "Fretamento e carta-partida",
+      "arts": [
+        "566",
+        "567"
+      ]
+    },
+    {
+      "titulo": "Conhecimento de carga",
+      "arts": [
+        "575",
+        "589"
+      ]
+    },
+    {
+      "titulo": "Câmbio marítimo",
+      "arts": [
+        "633"
+      ]
+    },
+    {
+      "titulo": "Seguro marítimo",
+      "arts": [
+        "667",
+        "685",
+        "711"
+      ]
+    },
+    {
+      "titulo": "Arribada forçada",
+      "arts": [
+        "740"
+      ]
+    },
+    {
+      "titulo": "Abalroação",
+      "arts": [
+        "749",
+        "752"
+      ]
+    },
+    {
+      "titulo": "Abandono ao segurador",
+      "arts": [
+        "753"
+      ]
+    },
+    {
+      "titulo": "Avarias grossas e simples",
+      "arts": [
+        "761",
+        "763",
+        "764"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/lim/lim556compilado.htm",
+    "https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-556-25-junho-1850-501245-normaatualizada-pl.html",
+    "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  ]
+}

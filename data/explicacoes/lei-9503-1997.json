@@ -1,0 +1,110 @@
+{
+  "id": "lei-9503-1997",
+  "resumo": "O Código de Trânsito Brasileiro (Lei nº 9.503/1997) regula o trânsito nas vias terrestres do país: o sistema de órgãos de trânsito, as regras de circulação, os veículos, a habilitação, as infrações e penalidades, o processo administrativo e os crimes de trânsito.",
+  "texto": "## Para que serve\n\nO CTB vale para o trânsito de qualquer natureza nas vias terrestres abertas à circulação (art. 1º). Ele diz como motoristas, motociclistas, ciclistas e pedestres devem se comportar, quais documentos o veículo e o condutor precisam ter, o que é infração, quanto ela custa em multa e pontos e quando a conduta passa a ser crime.\n\nA lei é de setembro de 1997, entrou em vigor 120 dias após a publicação (art. 340), em janeiro de 1998, e substituiu o Código Nacional de Trânsito anterior e outras leis (art. 341). Foi alterada muitas vezes, em especial nas regras sobre álcool ao volante (a chamada \"Lei Seca\").\n\n## Como está organizado\n\nO CTB tem 20 capítulos. Os principais são:\n\n- **I – Disposições preliminares** e **II – Sistema Nacional de Trânsito** (arts. 5º e seguintes): quem faz o quê (Contran, órgãos estaduais e municipais, polícias).\n- **III – Normas gerais de circulação e conduta** (arts. 26 a 67), e **III-A – Condução por motoristas profissionais** (arts. 67-A e seguintes).\n- **IV a VIII** – pedestres, cidadão, educação, sinalização e engenharia de tráfego; **IX a XIII-A** – veículos, registro, licenciamento, escolares e moto-frete.\n- **XIV – Habilitação** (arts. 140 a 160).\n- **XV – Infrações** (arts. 161 a 255), **XVI – Penalidades** (arts. 256 a 268) e **XVII – Medidas administrativas** (arts. 269 a 279).\n- **XVIII – Processo administrativo** (arts. 280 a 290).\n- **XIX – Crimes de trânsito** (arts. 291 a 312).\n- **XX – Disposições finais e transitórias**.\n\n## Ideias centrais\n\n- **Dever de cuidado.** Os usuários não podem agir de forma a constituir perigo ou obstáculo (art. 26), e o condutor deve ter sempre domínio do veículo (art. 28). As regras básicas de circulação estão no art. 29.\n- **Velocidade e cinto.** A velocidade máxima é a indicada pela sinalização, com limites padrão quando não houver placa (art. 61). O cinto é obrigatório para condutor e passageiros em todas as vias (art. 65).\n- **Pedestres e cidadãos.** O pedestre tem direito aos passeios e passagens apropriadas (art. 68). Qualquer cidadão pode pedir por escrito sinalização e fiscalização aos órgãos de trânsito (art. 72), e a educação para o trânsito é dever prioritário do sistema (art. 74).\n- **Habilitação.** A habilitação depende de exames (arts. 140 e 147); a Carteira Nacional de Habilitação é tratada no art. 159.\n- **Infrações e pontos.** Infração é o descumprimento de qualquer preceito do código (art. 161). As infrações são gravíssimas, graves, médias ou leves (art. 258), valendo 7, 5, 4 e 3 pontos (art. 259). A suspensão do direito de dirigir ocorre ao atingir 20, 30 ou 40 pontos em 12 meses, conforme o número de infrações gravíssimas (art. 261); a cassação está no art. 263.\n- **Álcool ao volante.** Dirigir sob influência de álcool é infração gravíssima, com multa multiplicada e suspensão por 12 meses (art. 165), e qualquer concentração de álcool sujeita o condutor a essas penalidades (art. 276). Recusar o teste também é infração gravíssima (art. 165-A). A comprovação pode ser feita por teste, exame clínico, perícia ou outros meios (art. 277).\n- **Celular e velocidade.** Dirigir usando fones ou celular é infração, e passa a ser gravíssima se o condutor estiver segurando ou manuseando o telefone (art. 252, parágrafo único). O excesso de velocidade está no art. 218.\n- **Processo administrativo.** A infração gera auto de infração (art. 280), a autoridade julga sua consistência (art. 281) e o infrator é notificado da penalidade (art. 282).\n- **Crimes de trânsito.** Aplicam-se as regras gerais do Código Penal e do Código de Processo Penal (art. 291). São crimes, entre outros, o homicídio culposo (art. 302) e a lesão corporal culposa (art. 303) na direção, a embriaguez ao volante (art. 306), o \"racha\" (art. 308) e entregar a direção a quem não está habilitado (art. 310).\n\n## Mudanças recentes visíveis no texto\n\nA Lei nº 14.071, de 2020, alterou dezenas de dispositivos, entre eles a escala de pontos para suspensão do art. 261. A Lei nº 14.599, de 2023, e a Lei nº 14.440, de 2022, também fizeram muitas alterações. Leis de 2025 e 2026 alteraram regras de habilitação (arts. 147, 148 e 159).",
+  "pontos": [
+    {
+      "titulo": "Alcance do código",
+      "arts": [
+        "1"
+      ]
+    },
+    {
+      "titulo": "Sistema Nacional de Trânsito",
+      "arts": [
+        "5",
+        "7"
+      ]
+    },
+    {
+      "titulo": "Deveres de usuários e condutores",
+      "arts": [
+        "26",
+        "28",
+        "29"
+      ]
+    },
+    {
+      "titulo": "Velocidade e cinto de segurança",
+      "arts": [
+        "61",
+        "65"
+      ]
+    },
+    {
+      "titulo": "Pedestres, cidadão e educação",
+      "arts": [
+        "68",
+        "72",
+        "74"
+      ]
+    },
+    {
+      "titulo": "Habilitação e CNH",
+      "arts": [
+        "140",
+        "147",
+        "159"
+      ]
+    },
+    {
+      "titulo": "Classificação das infrações e pontos",
+      "arts": [
+        "161",
+        "258",
+        "259"
+      ]
+    },
+    {
+      "titulo": "Suspensão e cassação da habilitação",
+      "arts": [
+        "261",
+        "263"
+      ]
+    },
+    {
+      "titulo": "Álcool ao volante e recusa ao teste",
+      "arts": [
+        "165",
+        "165-A",
+        "276",
+        "277"
+      ]
+    },
+    {
+      "titulo": "Excesso de velocidade e uso de celular",
+      "arts": [
+        "218",
+        "252"
+      ]
+    },
+    {
+      "titulo": "Auto de infração e defesa",
+      "arts": [
+        "280",
+        "281",
+        "282"
+      ]
+    },
+    {
+      "titulo": "Crimes de trânsito",
+      "arts": [
+        "291",
+        "302",
+        "303",
+        "306",
+        "308",
+        "310"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www12.senado.leg.br/noticias/especiais/especial-cidadania/transito-mais-rigor-para-salvar-vidas",
+    "https://www12.senado.leg.br/radio/1/noticia/2026/09/24/codigo-de-transito-completa-29-anos-e-se-adapta-a-mudancas-sociais"
+  ]
+}

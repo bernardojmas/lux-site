@@ -1,0 +1,92 @@
+{
+  "id": "lei-10826-2003",
+  "resumo": "Regula o registro, a posse, o porte e a comercialização de armas de fogo e munição, cria o Sistema Nacional de Armas (Sinarm) e define os crimes relacionados a armas.",
+  "texto": "## Para que serve\n\nA Lei nº 10.826, de 2003, chamada Estatuto do Desarmamento, estabelece um controle nacional sobre armas de fogo. Ela distingue com clareza duas situações: a **posse** (manter a arma registrada dentro de casa ou no local de trabalho de que se é responsável) e o **porte** (andar armado fora desses lugares), que é a regra proibida, com exceções. Também define os crimes ligados a armas e organiza o cadastro centralizado na Polícia Federal.\n\n## Como a lei está organizada\n\n- **Capítulo I** – Sistema Nacional de Armas – Sinarm (arts. 1º e 2º).\n- **Capítulo II** – registro (arts. 3º a 5º).\n- **Capítulo III** – porte (arts. 6º a 11-A).\n- **Capítulo IV** – crimes e penas (arts. 12 a 21-A).\n- **Capítulo V** – disposições gerais (arts. 22 a 34-A): classificação das armas, destino das armas apreendidas, simulacros, idade mínima, regularização e entrega voluntária.\n- **Capítulo VI** – disposições finais (arts. 35 a 37), incluindo o artigo submetido a referendo.\n\n## Ideias principais\n\n- **Sinarm:** funciona na Polícia Federal e cadastra armas, proprietários, autorizações de porte e ocorrências (arts. 1º e 2º).\n- **Registro obrigatório:** toda arma deve ser registrada; as de uso restrito são registradas no Comando do Exército (art. 3º).\n- **Requisitos para comprar arma de uso permitido:** declarar efetiva necessidade e comprovar idoneidade (certidões negativas e ausência de inquérito ou processo criminal), ocupação lícita e residência certa, capacidade técnica e aptidão psicológica (art. 4º). É vedada a compra por menores de 25 anos, salvo integrantes de certas categorias (art. 28).\n- **Posse:** o certificado de registro autoriza manter a arma apenas dentro da residência ou do local de trabalho do qual o dono seja titular ou responsável legal (art. 5º).\n- **Porte:** é proibido em todo o país, salvo nos casos da legislação própria e para as categorias listadas, como Forças Armadas, polícias, guardas municipais em certas condições e empresas de segurança privada (art. 6º). Para os demais, a autorização de porte de uso permitido cabe à Polícia Federal, exige demonstrar efetiva necessidade por atividade profissional de risco ou ameaça à integridade física e pode ter eficácia temporária e territorial limitada (art. 10).\n- **Crimes:** posse irregular de arma de uso permitido (art. 12, detenção de 1 a 3 anos); omissão de cautela que permita a menor ou pessoa com deficiência mental se apoderar da arma (art. 13); porte ilegal de arma de uso permitido (art. 14) e disparo em via pública (art. 15), ambos com reclusão de 2 a 4 anos; posse ou porte de arma de uso restrito (art. 16); comércio ilegal (art. 17) e tráfico internacional de armas (art. 18).\n- **Endurecimento em 2019:** a Lei nº 13.964, de 2019 (Pacote Anticrime), deu nova redação aos arts. 16, 17, 18 e 20, elevando penas e prevendo aumento quando o crime é praticado por integrantes das categorias autorizadas ou por reincidente.\n- **Simulacros e entrega voluntária:** é proibido fabricar e vender réplicas que se confundam com armas reais (art. 26). Quem entrega a arma voluntariamente à Polícia Federal pode ser indenizado, com extinção da punibilidade da posse irregular (arts. 31 e 32).\n\n## O referendo de 2005\n\nO art. 35 proíbe a venda de armas e munição no país, salvo para as categorias do art. 6º, mas condicionou sua vigência a um referendo (§ 1º). Na consulta de 23 de outubro de 2005, a maioria dos eleitores votou contra a proibição. Como explicou a Câmara na época, o resultado manteve o comércio legal de armas, sem mudar as exigências de registro, posse e porte já previstas no Estatuto. Por isso, embora o texto do art. 35 continue publicado, a proibição nele prevista não entrou em vigor.\n\n## Para ler com atenção\n\nGrande parte das regras práticas (calibres, quantidade de armas, categorias de uso) é definida em decretos e atos do Exército e da Polícia Federal, que mudam com frequência (art. 23). Por isso, a lei deve ser lida junto com o regulamento vigente.",
+  "pontos": [
+    {
+      "titulo": "Sinarm e cadastro de armas",
+      "arts": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "titulo": "Registro obrigatório",
+      "arts": [
+        "3"
+      ]
+    },
+    {
+      "titulo": "Requisitos para adquirir arma",
+      "arts": [
+        "4"
+      ]
+    },
+    {
+      "titulo": "Posse em casa ou no trabalho",
+      "arts": [
+        "5"
+      ]
+    },
+    {
+      "titulo": "Proibição do porte e exceções",
+      "arts": [
+        "6"
+      ]
+    },
+    {
+      "titulo": "Autorização de porte pela Polícia Federal",
+      "arts": [
+        "10"
+      ]
+    },
+    {
+      "titulo": "Posse irregular de arma de uso permitido",
+      "arts": [
+        "12"
+      ]
+    },
+    {
+      "titulo": "Porte ilegal e disparo de arma",
+      "arts": [
+        "14",
+        "15"
+      ]
+    },
+    {
+      "titulo": "Arma de uso restrito",
+      "arts": [
+        "16"
+      ]
+    },
+    {
+      "titulo": "Comércio ilegal e tráfico internacional",
+      "arts": [
+        "17",
+        "18"
+      ]
+    },
+    {
+      "titulo": "Entrega voluntária de armas",
+      "arts": [
+        "31",
+        "32"
+      ]
+    },
+    {
+      "titulo": "Proibição do comércio sujeita a referendo",
+      "arts": [
+        "35"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm",
+    "https://www.camara.leg.br/noticias/74680-eleitores-decidem-manter-o-comercio-de-armas-no-pais/",
+    "https://www.camara.leg.br/tv/165209-o-que-muda-com-o-referendo/"
+  ]
+}

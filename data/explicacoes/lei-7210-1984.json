@@ -1,0 +1,105 @@
+{
+  "id": "lei-7210-1984",
+  "resumo": "A Lei de Execução Penal (Lei nº 7.210/1984) regula o cumprimento das penas e das medidas de segurança: direitos e deveres do preso, disciplina, órgãos da execução, estabelecimentos penais, regimes e progressão, saídas, remição, livramento condicional e incidentes da execução.",
+  "texto": "## Para que serve\n\nDepois que alguém é condenado, começa a fase de execução penal. A LEP diz como a pena é cumprida e com que objetivos: efetivar a decisão criminal e proporcionar condições para a integração social do condenado e do internado (art. 1º). Ao preso são assegurados todos os direitos que não foram atingidos pela sentença ou pela lei (art. 3º).\n\nA lei é de 11 de julho de 1984, mesmo ano da reforma da Parte Geral do Código Penal, e completou 40 anos em 2024. Ela é aplicada em conjunto com o Código de Processo Penal (art. 2º) e foi alterada muitas vezes.\n\n## Como está organizada\n\n- **Título I – Objeto e aplicação da lei** (arts. 1º a 4º).\n- **Título II – Do condenado e do internado**: classificação (incluindo exame criminológico e identificação do perfil genético), assistência (material, à saúde, jurídica, educacional, social e religiosa), trabalho, e deveres, direitos e disciplina (arts. 5º a 60).\n- **Título III – Órgãos da execução penal** (arts. 61 a 81-B): Conselho Nacional de Política Criminal e Penitenciária, juízo da execução, Ministério Público, Conselho Penitenciário, departamentos penitenciários, patronato, conselho da comunidade e Defensoria Pública.\n- **Título IV – Estabelecimentos penais** (arts. 82 a 104): penitenciária, colônia agrícola ou industrial, casa do albergado, centro de observação, hospital de custódia e cadeia pública.\n- **Título V – Execução das penas em espécie**: penas privativas de liberdade (regimes, autorizações de saída, remição, livramento condicional, monitoração eletrônica), restritivas de direitos, suspensão condicional e multa.\n- **Títulos VI a IX**: medidas de segurança, incidentes de execução, procedimento judicial e disposições finais.\n\n## Ideias centrais\n\n- **Individualização da execução.** Os condenados são classificados segundo antecedentes e personalidade (art. 5º), e o condenado em regime fechado passa por exame criminológico (art. 8º).\n- **Assistência e trabalho.** A assistência ao preso é dever do Estado, para prevenir o crime e orientar o retorno à sociedade (arts. 10 e 11). O trabalho tem finalidade educativa e produtiva (art. 28) e é obrigatório para o condenado à pena privativa de liberdade, conforme suas aptidões (art. 31).\n- **Direitos, deveres e disciplina.** Todas as autoridades devem respeitar a integridade física e moral dos presos (art. 40). Os direitos do preso estão no art. 41, e os deveres, no art. 39. As faltas são leves, médias ou graves (art. 49); as graves estão no art. 50, e o art. 52 trata do regime disciplinar diferenciado.\n- **Juízo da execução.** O juiz da execução decide sobre progressão, remição, livramento, saídas e outros benefícios (art. 66). A Defensoria Pública atua na execução em defesa dos necessitados (art. 81-A).\n- **Progressão e regressão.** A pena é cumprida de forma progressiva, passando a regimes menos rigorosos conforme percentuais mínimos de cumprimento que variam com a primariedade, a violência do crime e a natureza hedionda (art. 112). Também se exige boa conduta e exame criminológico (art. 112, § 1º). Há regressão para regime mais rigoroso nas hipóteses do art. 118.\n- **Saídas.** A permissão de saída, com escolta, cabe em casos como falecimento de familiar ou tratamento de saúde (art. 120). A saída temporária, para condenados do semiaberto, hoje está limitada às hipóteses que restaram no art. 122.\n- **Remição.** O condenado em regime fechado ou semiaberto pode abater dias de pena: um dia a cada três de trabalho ou a cada 12 horas de estudo (art. 126).\n- **Livramento condicional e monitoração.** O livramento é concedido pelo juiz quando presentes os requisitos do Código Penal (art. 131). A monitoração eletrônica pode ser determinada nos casos do art. 146-B.\n\n## Mudanças recentes visíveis no texto\n\nA Lei nº 13.964, de 2019, reescreveu as frações de progressão do art. 112 e alterou regras de falta grave e saída temporária. A Lei nº 14.843, de 2024, revogou hipóteses de saída temporária (art. 122), passou a exigir exame criminológico para a progressão (art. 112, § 1º) e ampliou a monitoração eletrônica. Leis de 2026, como a nº 15.358 e a nº 15.402, mudaram percentuais do art. 112 e incluíram os arts. 41-A e 41-B, sobre monitoramento de encontros de presos ligados a organizações criminosas.",
+  "pontos": [
+    {
+      "titulo": "Objetivos da execução e direitos preservados",
+      "arts": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "titulo": "Classificação, exame criminológico e perfil genético",
+      "arts": [
+        "5",
+        "8",
+        "9-A"
+      ]
+    },
+    {
+      "titulo": "Assistência ao preso",
+      "arts": [
+        "10",
+        "11"
+      ]
+    },
+    {
+      "titulo": "Trabalho do condenado",
+      "arts": [
+        "28",
+        "31"
+      ]
+    },
+    {
+      "titulo": "Deveres e direitos do preso",
+      "arts": [
+        "39",
+        "40",
+        "41"
+      ]
+    },
+    {
+      "titulo": "Faltas disciplinares e regime disciplinar diferenciado",
+      "arts": [
+        "49",
+        "50",
+        "52"
+      ]
+    },
+    {
+      "titulo": "Juiz da execução e Defensoria Pública",
+      "arts": [
+        "66",
+        "81-A"
+      ]
+    },
+    {
+      "titulo": "Estabelecimentos penais",
+      "arts": [
+        "83",
+        "87",
+        "88"
+      ]
+    },
+    {
+      "titulo": "Progressão e regressão de regime",
+      "arts": [
+        "110",
+        "112",
+        "118"
+      ]
+    },
+    {
+      "titulo": "Permissão de saída e saída temporária",
+      "arts": [
+        "120",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "titulo": "Remição pelo trabalho e pelo estudo",
+      "arts": [
+        "126"
+      ]
+    },
+    {
+      "titulo": "Livramento condicional e monitoração eletrônica",
+      "arts": [
+        "131",
+        "146-B"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l7210compilado.htm",
+    "https://www12.senado.leg.br/noticias/materias/2019/12/26/pacote-anticrime-e-sancionado-com-vetos",
+    "https://www.oabsp.org.br/jornaldaadvocacia/24-07-11-1837-especialistas-destacam-avancos-e-retrocessos-na-lei-de-execucao-penal-brasileira"
+  ]
+}

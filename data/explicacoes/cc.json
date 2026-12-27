@@ -1,0 +1,27 @@
+{
+  "id": "cc",
+  "resumo": "O Código Civil (Lei nº 10.406/2002) regula a vida privada das pessoas: personalidade e capacidade, bens, contratos e obrigações, responsabilidade civil, empresas, propriedade, família e herança.",
+  "texto": "## Para que serve\n\nO Código Civil é a lei geral das relações entre particulares. Ele diz quando uma pessoa passa a ter direitos, como se fazem e se desfazem negócios, quem deve indenizar um dano, o que é ser dono ou possuidor de algo, como se formam as famílias e para quem vão os bens de quem morre. Muitas outras leis (como o Código de Defesa do Consumidor) tratam de situações específicas, mas usam o Código Civil como base.\n\nO código atual foi sancionado em janeiro de 2002 e, conforme seu art. 2.044, entrou em vigor um ano após a publicação, em janeiro de 2003. Ele revogou o Código Civil de 1916 e a primeira parte do Código Comercial de 1850 (art. 2.045). O projeto tramitou no Congresso por mais de duas décadas e foi elaborado sob coordenação do jurista Miguel Reale.\n\n## Como está organizado\n\nO código tem uma **Parte Geral** e uma **Parte Especial**.\n\n- **Parte Geral** (arts. 1º a 232): Livro I – Das Pessoas (pessoas naturais, pessoas jurídicas e domicílio); Livro II – Dos Bens; Livro III – Dos Fatos Jurídicos (negócio jurídico, atos ilícitos, prescrição e decadência, prova).\n- **Parte Especial**: Livro I – Direito das Obrigações (inclui contratos e responsabilidade civil, a partir do art. 233); Livro II – Direito de Empresa (a partir do art. 966); Livro III – Direito das Coisas (posse e propriedade, a partir do art. 1.196); Livro IV – Direito de Família (a partir do art. 1.511); Livro V – Direito das Sucessões (a partir do art. 1.784); e um Livro Complementar com disposições finais e transitórias.\n\n## Ideias centrais\n\n- **Personalidade e capacidade.** Toda pessoa é capaz de direitos (art. 1º). A personalidade começa com o nascimento com vida, mas os direitos do nascituro ficam protegidos desde a concepção (art. 2º). São absolutamente incapazes apenas os menores de 16 anos (art. 3º), e a menoridade termina aos 18 (art. 5º). Os direitos da personalidade, como nome, imagem e privacidade, têm capítulo próprio (arts. 11 a 21).\n- **Ato ilícito e dever de indenizar.** Quem causa dano a outra pessoa por ação, omissão, negligência ou imprudência, ainda que o dano seja só moral, comete ato ilícito (art. 186), e também quem abusa de um direito (art. 187). Quem comete ato ilícito deve reparar o dano (art. 927).\n- **Prescrição.** Os direitos não podem ser cobrados para sempre: a regra geral é de dez anos (art. 205), com prazos menores listados no art. 206.\n- **Contratos.** A liberdade de contratar é exercida nos limites da função social do contrato (art. 421), e as partes devem agir com boa-fé (art. 422). Contratos de longa duração podem ser resolvidos quando uma prestação se torna excessivamente onerosa por fato extraordinário (art. 478).\n- **Propriedade e usucapião.** O proprietário pode usar, gozar e dispor da coisa (art. 1.228); quem possui um imóvel como seu por longo tempo pode adquiri-lo por usucapião (art. 1.238 e seguintes).\n- **Família.** O casamento se baseia na igualdade de direitos e deveres dos cônjuges (art. 1.511), e a união estável é reconhecida como entidade familiar (art. 1.723). Parentes, cônjuges e companheiros podem pedir alimentos uns aos outros (art. 1.694).\n- **Sucessões.** Com a morte, a herança passa imediatamente aos herdeiros (art. 1.784). A ordem da sucessão legítima está no art. 1.829, e descendentes, ascendentes e cônjuge são herdeiros necessários (art. 1.845).\n\n## Mudanças recentes visíveis no texto\n\nAs notas do texto compilado mostram alterações frequentes. A Lei nº 13.874, de 2019, incluiu o parágrafo único do art. 421 (intervenção mínima nos contratos) e o art. 421-A (presunção de contratos paritários). A Lei nº 13.777, de 2018, criou a multipropriedade imobiliária (arts. 1.358-B e seguintes). A Lei nº 14.905, de 2024, alterou regras sobre juros e atualização monetária (arts. 389 e 406). Há também alterações de 2025 e 2026 em dispositivos como o art. 206.",
+  "pontos": [
+    {"titulo": "Início da personalidade e nascituro", "arts": ["1", "2"]},
+    {"titulo": "Incapacidade e maioridade", "arts": ["3", "4", "5"]},
+    {"titulo": "Direitos da personalidade", "arts": ["11", "12", "20", "21"]},
+    {"titulo": "Ato ilícito e abuso de direito", "arts": ["186", "187"]},
+    {"titulo": "Prescrição", "arts": ["189", "205", "206"]},
+    {"titulo": "Função social do contrato e boa-fé", "arts": ["421", "421-A", "422"]},
+    {"titulo": "Onerosidade excessiva", "arts": ["478"]},
+    {"titulo": "Responsabilidade civil", "arts": ["927"]},
+    {"titulo": "Empresário", "arts": ["966"]},
+    {"titulo": "Propriedade e usucapião", "arts": ["1228", "1238"]},
+    {"titulo": "Casamento, união estável e alimentos", "arts": ["1511", "1723", "1694"]},
+    {"titulo": "Herança e ordem de sucessão", "arts": ["1784", "1829", "1845"]}
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "https://www12.senado.leg.br/noticias/materias/2003/01/10/novo-codigo-civil-entra-em-vigor"
+  ]
+}

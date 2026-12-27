@@ -1,0 +1,87 @@
+{
+  "id": "decreto-24643-1934",
+  "resumo": "Código de Águas de 1934: classifica as águas (públicas, comuns e particulares), regula seu aproveitamento e servidões e disciplina o aproveitamento de quedas d'água e a indústria hidrelétrica por concessões e autorizações.",
+  "texto": "## Para que serve\n\nO Decreto nº 24.643, de 10 de julho de 1934, conhecido como Código de Águas, foi editado pelo Governo Provisório e por muito tempo foi a principal norma brasileira sobre águas. Ele faz duas coisas: define a quem pertencem as águas e como podem ser usadas, e cria um regime de concessões e autorizações para o aproveitamento da energia hidráulica, o que o tornou uma base histórica do setor elétrico.\n\nAo ler o Código hoje, é preciso lembrar o contexto. Como explica artigo publicado na Revista de Informação Legislativa do Senado, a Constituição de 1988 passou a repartir as águas entre União e Estados, e a doutrina entende que ela, junto com a Lei nº 9.433, de 1997 (Política Nacional de Recursos Hídricos), derrogou os dispositivos do Código que tratavam águas como particulares. O texto compilado não marca esses artigos como revogados, mas eles devem ser lidos com essa ressalva.\n\n## Como o Código está organizado\n\n- **Livro I – Águas em geral e sua propriedade** (arts. 1º a 33): águas públicas, comuns e particulares, álveo e margens, acessão (ilhas, aluvião, avulsão), titularidade das águas públicas e desapropriação.\n- **Livro II – Aproveitamento das águas** (arts. 34 a 138): águas comuns de todos; aproveitamento das águas públicas (navegação, portos, caça e pesca, derivação, desobstrução); águas comuns e particulares; águas subterrâneas; águas pluviais; águas nocivas; servidão legal de aqueduto.\n- **Livro III – Forças hidráulicas e indústria hidrelétrica** (arts. 139 a 205): energia hidráulica, concessões, autorizações, fiscalização e disposições gerais.\n\n## Ideias principais\n\n- **Classificação das águas:** as águas públicas podem ser de uso comum ou dominicais (art. 1º); são de uso comum, por exemplo, os mares territoriais e as correntes navegáveis (art. 2º). O Código também previa águas comuns (correntes não navegáveis, art. 7º) e particulares (nascentes e águas em terrenos particulares, art. 8º) – esta última categoria é a que se considera superada pela Constituição de 1988.\n- **Titularidade:** o art. 29 distribuía as águas públicas entre União, Estados e Municípios, divisão que hoje deve ser lida à luz dos arts. 20 e 26 da Constituição.\n- **Uso para as primeiras necessidades:** é assegurado o uso gratuito de qualquer corrente ou nascente para as primeiras necessidades da vida, se houver caminho público (art. 34). Todos podem usar as águas públicas segundo os regulamentos, com preferência para o abastecimento das populações (art. 36).\n- **Derivação dependente de outorga:** derivar águas públicas para agricultura, indústria e higiene exige concessão (em caso de utilidade pública) ou autorização administrativa (art. 43) – raiz histórica da atual outorga de direito de uso de recursos hídricos.\n- **Águas subterrâneas e pluviais:** o dono do terreno pode captar águas subterrâneas sem prejudicar aproveitamentos existentes (art. 96); o Código define e regula as águas pluviais (art. 102).\n- **Poluição:** ninguém pode contaminar as águas que não consome em prejuízo de terceiros (art. 109).\n- **Servidão de aqueduto:** permite canalizar águas pelo terreno alheio, mediante indenização prévia, para as primeiras necessidades e outros fins (art. 117).\n- **Energia hidráulica:** o aproveitamento industrial de quedas d'água segue o regime de autorizações e concessões do Código (art. 139); os aproveitamentos acima de 150 kW são de utilidade pública e dependem de concessão (art. 140), sempre respeitando interesses gerais como a alimentação das populações ribeirinhas (art. 143). As concessões eram outorgadas por decreto do Presidente da República (art. 150) e conferidas apenas a brasileiros ou empresas organizadas no Brasil (art. 195).\n\n## Para ler com atenção\n\nMuitos dispositivos do Livro III foram superados por leis posteriores do setor elétrico e mencionam órgãos que já não existem. As notas do texto registram alterações antigas, principalmente do Decreto-Lei nº 3.763, de 1941. Para a gestão atual da água, o Código deve ser lido junto com a Lei nº 9.433, de 1997.",
+  "pontos": [
+    {
+      "titulo": "Águas públicas de uso comum e dominicais",
+      "arts": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "titulo": "Águas comuns e particulares",
+      "arts": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "titulo": "Titularidade das águas públicas",
+      "arts": [
+        "29"
+      ]
+    },
+    {
+      "titulo": "Uso para as primeiras necessidades",
+      "arts": [
+        "34",
+        "36"
+      ]
+    },
+    {
+      "titulo": "Derivação e outorga",
+      "arts": [
+        "43"
+      ]
+    },
+    {
+      "titulo": "Águas subterrâneas",
+      "arts": [
+        "96"
+      ]
+    },
+    {
+      "titulo": "Águas pluviais",
+      "arts": [
+        "102"
+      ]
+    },
+    {
+      "titulo": "Proibição de contaminar as águas",
+      "arts": [
+        "109"
+      ]
+    },
+    {
+      "titulo": "Servidão de aqueduto",
+      "arts": [
+        "117"
+      ]
+    },
+    {
+      "titulo": "Regime de concessões hidrelétricas",
+      "arts": [
+        "139",
+        "140",
+        "143"
+      ]
+    },
+    {
+      "titulo": "Concessões e requisitos dos concessionários",
+      "arts": [
+        "150",
+        "195"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/decreto/d24643compilado.htm",
+    "https://www12.senado.leg.br/ril/edicoes/49/194/ril_v49_n194_p147.pdf"
+  ]
+}

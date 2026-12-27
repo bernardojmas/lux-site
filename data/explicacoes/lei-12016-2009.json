@@ -1,0 +1,83 @@
+{
+  "id": "lei-12016-2009",
+  "resumo": "Regula o mandado de segurança individual e coletivo, a ação constitucional usada para proteger direito líquido e certo contra ato ilegal ou abusivo de autoridade pública ou de quem exerça função pública.",
+  "texto": "## Para que serve\n\nO mandado de segurança é uma garantia prevista na Constituição (art. 5º, incisos LXIX e LXX) para proteger **direito líquido e certo** – aquele que pode ser comprovado de plano, com documentos – quando não couber habeas corpus ou habeas data. A Lei nº 12.016, de 2009, reúne em um só texto as regras do instrumento: ela revogou a antiga Lei nº 1.533, de 1951, e outras leis esparsas (art. 29). Segundo a cobertura da época, uma das principais novidades foi disciplinar o mandado de segurança coletivo, criado pela Constituição de 1988 mas até então sem regulamentação legal.\n\n## Como a lei está organizada\n\nA lei é curta (29 artigos) e não tem divisões em títulos ou capítulos. Em linhas gerais, segue esta ordem:\n\n- **Arts. 1º a 5º:** cabimento, quem é autoridade e quando o mandado não é admitido.\n- **Arts. 6º a 13:** petição inicial, liminar, informações da autoridade, Ministério Público e sentença.\n- **Arts. 14 a 20:** recursos, suspensão de liminar e de sentença, competência originária dos tribunais e prioridade de julgamento.\n- **Arts. 21 e 22:** mandado de segurança coletivo.\n- **Arts. 23 a 29:** prazo decadencial, honorários, crime de desobediência e disposições finais.\n\n## Ideias principais\n\n- **Cabimento:** protege pessoa física ou jurídica que sofra, ou tema sofrer, violação de direito líquido e certo por ilegalidade ou abuso de poder de autoridade (art. 1º). Equiparam-se a autoridades, por exemplo, dirigentes de entidades que exerçam atribuições do poder público; não cabe contra atos de gestão comercial de empresas estatais e concessionárias (art. 1º, §§ 1º e 2º).\n- **Quando não cabe:** contra ato sujeito a recurso administrativo com efeito suspensivo independentemente de caução, contra decisão judicial recorrível com efeito suspensivo e contra decisão transitada em julgado (art. 5º).\n- **Rito:** a inicial indica a autoridade coatora e a pessoa jurídica a que ela pertence (art. 6º). O juiz notifica a autoridade para informar em 10 dias e pode suspender o ato (liminar) se houver fundamento relevante e risco de ineficácia, podendo exigir caução (art. 7º).\n- **Restrições à liminar:** o art. 7º, § 2º, proíbe liminar em certas matérias, como compensação de créditos tributários e aumento de vencimentos de servidores. Esse dispositivo, o art. 1º, o art. 22 e outros trazem a nota \"Vide ADIN 4296\", ação de controle de constitucionalidade no STF; vale conferir a situação atual desse julgamento.\n- **Sentença e recursos:** cabe apelação da sentença, e a sentença que concede a segurança está sujeita a reexame obrigatório (art. 14). O presidente do tribunal pode suspender liminar ou sentença para evitar grave lesão à ordem, à saúde, à segurança ou à economia públicas (art. 15).\n- **Prioridade:** os processos de mandado de segurança têm prioridade sobre todos os atos judiciais, salvo habeas corpus (art. 20).\n- **Mandado de segurança coletivo:** pode ser impetrado por partido político com representação no Congresso e por sindicato, entidade de classe ou associação em funcionamento há pelo menos um ano, em defesa de direitos coletivos ou individuais homogêneos (art. 21). A coisa julgada alcança os membros do grupo representado (art. 22).\n- **Prazo de 120 dias:** o direito de impetrar se extingue 120 dias após a ciência do ato (art. 23).\n- **Sem honorários:** não há condenação em honorários advocatícios nem embargos infringentes, mas cabe sanção por má-fé (art. 25).\n- **Desobediência:** descumprir decisão em mandado de segurança é crime de desobediência, sem prejuízo de outras sanções (art. 26).\n\n## Mudanças posteriores\n\nA única alteração com nota no texto é a da Lei nº 13.676, de 2018, que assegurou a defesa oral no julgamento de pedido liminar nos casos de competência originária dos tribunais (art. 16). Note que a lei ainda menciona artigos do Código de Processo Civil de 1973, hoje substituído pelo CPC de 2015.",
+  "pontos": [
+    {
+      "titulo": "Cabimento e direito líquido e certo",
+      "arts": [
+        "1"
+      ]
+    },
+    {
+      "titulo": "Hipóteses em que não cabe",
+      "arts": [
+        "5"
+      ]
+    },
+    {
+      "titulo": "Petição inicial e autoridade coatora",
+      "arts": [
+        "6"
+      ]
+    },
+    {
+      "titulo": "Liminar e suas restrições",
+      "arts": [
+        "7"
+      ]
+    },
+    {
+      "titulo": "Indeferimento da inicial",
+      "arts": [
+        "10"
+      ]
+    },
+    {
+      "titulo": "Apelação e reexame necessário",
+      "arts": [
+        "14"
+      ]
+    },
+    {
+      "titulo": "Suspensão de liminar e de sentença",
+      "arts": [
+        "15"
+      ]
+    },
+    {
+      "titulo": "Prioridade de julgamento",
+      "arts": [
+        "20"
+      ]
+    },
+    {
+      "titulo": "Mandado de segurança coletivo",
+      "arts": [
+        "21",
+        "22"
+      ]
+    },
+    {
+      "titulo": "Prazo de 120 dias",
+      "arts": [
+        "23"
+      ]
+    },
+    {
+      "titulo": "Honorários e desobediência",
+      "arts": [
+        "25",
+        "26"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+    "https://conjur.com.br/2009-ago-10/sancionada-lei-disciplina-mandado-seguranca-individual-coletivo/"
+  ]
+}

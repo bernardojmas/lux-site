@@ -1,0 +1,89 @@
+{
+  "id": "lei-8429-1992",
+  "resumo": "Define os atos de improbidade administrativa – enriquecimento ilícito, prejuízo ao erário e violação dos princípios da administração – e as sanções e o processo para punir agentes públicos e particulares que deles participem.",
+  "texto": "## Para que serve\n\nA Lei nº 8.429, de 1992, concretiza o art. 37, § 4º, da Constituição, segundo o qual atos de improbidade podem levar à suspensão dos direitos políticos, à perda da função pública, à indisponibilidade de bens e ao ressarcimento ao erário. Ela não é uma lei penal: as sanções são civis e político-administrativas e se aplicam sem prejuízo de eventuais processos criminais. Seu objetivo declarado é proteger a probidade na organização do Estado e a integridade do patrimônio público e social (art. 1º).\n\nA lei foi profundamente reescrita pela **Lei nº 14.230, de 2021** – quase todos os artigos trazem a nota \"Redação dada\" ou \"Incluído\" por ela. Conforme noticiado pela Agência Senado na época, a mudança central foi exigir dolo e acabar com a improbidade culposa, além de unificar a prescrição.\n\n## Como a lei está organizada\n\n- **Capítulo I** – disposições gerais (arts. 1º a 8º-A): conceito, quem responde, sucessores.\n- **Capítulo II** – os atos de improbidade, em três seções: enriquecimento ilícito (art. 9º), prejuízo ao erário (art. 10) e violação de princípios (art. 11). A antiga Seção II-A (art. 10-A) foi revogada.\n- **Capítulo III** – das penas (art. 12).\n- **Capítulo IV** – declaração de bens (art. 13).\n- **Capítulo V** – procedimento administrativo e processo judicial (arts. 14 a 18-A).\n- **Capítulo VI** – disposições penais (arts. 19 a 22).\n- **Capítulo VII** – prescrição (arts. 23 a 23-C).\n- **Capítulo VIII** – disposições finais (arts. 24 e 25).\n\n## Ideias principais\n\n- **Só há improbidade dolosa:** são atos de improbidade as condutas dolosas previstas nos arts. 9º, 10 e 11; dolo é a vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade (art. 1º, §§ 1º a 3º). Divergência de interpretação baseada em jurisprudência não configura improbidade (§ 8º).\n- **Quem responde:** agente público em sentido amplo, inclusive quem exerce função transitória ou sem remuneração (art. 2º), e o particular que induza ou concorra dolosamente para o ato (art. 3º). Herdeiros respondem só pela reparação, até o limite da herança (art. 8º).\n- **Três tipos de ato:** enriquecimento ilícito, como receber vantagem indevida (art. 9º); lesão ao erário com perda patrimonial efetiva e comprovada (art. 10); e atentado aos princípios, hoje restrito às condutas listadas nos incisos do art. 11 – entre elas o nepotismo (inciso XI) e a publicidade oficial usada para promoção pessoal (inciso XII). O art. 11 também exige lesividade relevante (§ 4º).\n- **Sanções:** variam conforme o tipo e incluem perda de bens acrescidos, perda da função, suspensão dos direitos políticos (até 14 anos no caso do art. 9º), multa civil e proibição de contratar com o poder público (art. 12).\n- **Declaração de bens:** a posse no cargo depende da apresentação da declaração de imposto de renda, atualizada anualmente (art. 13).\n- **Processo:** pelo texto atual, a ação é proposta pelo Ministério Público e segue o procedimento comum do CPC (art. 17); o artigo traz a nota \"Vide ADI 7042 e 7043\", ações em que o STF examinou esse ponto, e convém conferir o resultado. O MP pode celebrar acordo de não persecução civil, desde que haja, no mínimo, ressarcimento integral do dano (art. 17-B). A sentença deve indicar com precisão os elementos do ato, que não se presumem (art. 17-C), e a ação de improbidade é sancionatória, não servindo para controlar políticas públicas (art. 17-D).\n- **Prescrição:** 8 anos a partir do fato (ou do fim da infração permanente), com causas de interrupção, reinício pela metade do prazo e prescrição intercorrente (art. 23).\n\n## Para ler com atenção\n\nPor causa da reforma de 2021, decisões e livros anteriores podem descrever regras que já não estão no texto, como a improbidade culposa ou a legitimidade ampla para propor a ação. Vários dispositivos têm notas \"Vide ADI\", indicando questionamento no STF.",
+  "pontos": [
+    {
+      "titulo": "Conceito de improbidade e exigência de dolo",
+      "arts": [
+        "1"
+      ]
+    },
+    {
+      "titulo": "Quem é agente público para a lei",
+      "arts": [
+        "2"
+      ]
+    },
+    {
+      "titulo": "Particulares e terceiros",
+      "arts": [
+        "3"
+      ]
+    },
+    {
+      "titulo": "Responsabilidade de herdeiros e sucessores",
+      "arts": [
+        "8",
+        "8-A"
+      ]
+    },
+    {
+      "titulo": "Enriquecimento ilícito",
+      "arts": [
+        "9"
+      ]
+    },
+    {
+      "titulo": "Prejuízo ao erário",
+      "arts": [
+        "10"
+      ]
+    },
+    {
+      "titulo": "Violação dos princípios, nepotismo e promoção pessoal",
+      "arts": [
+        "11"
+      ]
+    },
+    {
+      "titulo": "Sanções",
+      "arts": [
+        "12"
+      ]
+    },
+    {
+      "titulo": "Declaração de bens",
+      "arts": [
+        "13"
+      ]
+    },
+    {
+      "titulo": "Ação de improbidade e Ministério Público",
+      "arts": [
+        "17",
+        "17-D"
+      ]
+    },
+    {
+      "titulo": "Acordo de não persecução civil",
+      "arts": [
+        "17-B"
+      ]
+    },
+    {
+      "titulo": "Prescrição de 8 anos e intercorrente",
+      "arts": [
+        "23"
+      ]
+    }
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+    "https://www12.senado.leg.br/noticias/materias/2021/10/26/lei-define-novas-regras-para-improbidade-administrativa"
+  ]
+}

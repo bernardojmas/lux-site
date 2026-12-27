@@ -1,0 +1,29 @@
+{
+  "id": "cp",
+  "resumo": "O Código Penal (Decreto-Lei nº 2.848/1940) define quais condutas são crimes no Brasil, quais penas cabem a cada uma e as regras gerais para aplicá-las.",
+  "texto": "## Para que serve\n\nO Código Penal é a principal lei que descreve crimes e penas. Ele responde a duas perguntas: quando alguém pode ser punido criminalmente (Parte Geral) e quais condutas concretas são crimes, com a pena de cada uma (Parte Especial). Há muitas leis penais fora do código (drogas, armas, Lei Maria da Penha, crimes de trânsito), mas elas seguem as regras gerais definidas aqui.\n\nO código é um decreto-lei de 7 de dezembro de 1940, editado pelo Poder Executivo. Sua Parte Geral (arts. 1º a 120) foi inteiramente reescrita pela Lei nº 7.209, de 1984, e a Parte Especial recebeu dezenas de alterações desde então.\n\n## Como está organizado\n\n- **Parte Geral**: Título I – aplicação da lei penal; II – do crime; III – imputabilidade penal; IV – concurso de pessoas; V – das penas; VI – medidas de segurança; VII – ação penal; VIII – extinção da punibilidade.\n- **Parte Especial**, dividida por bem jurídico protegido: crimes contra a pessoa (a partir do art. 121), contra o patrimônio (art. 155), contra a propriedade imaterial, contra a organização do trabalho, contra o sentimento religioso e o respeito aos mortos, contra a dignidade sexual (art. 213), contra a família, contra a incolumidade pública, contra a paz pública, contra a fé pública, contra a administração pública (art. 312) e, desde 2021, contra o Estado Democrático de Direito (arts. 359-I e seguintes).\n\n## Ideias centrais\n\n- **Legalidade e anterioridade.** Não há crime sem lei anterior que o defina, nem pena sem prévia previsão legal (art. 1º). Se uma lei nova deixa de considerar um fato crime, ela beneficia quem já foi condenado (art. 2º).\n- **Dolo e culpa.** O crime é doloso quando o agente quis o resultado ou assumiu o risco; culposo quando resultou de imprudência, negligência ou imperícia. Só há punição por culpa quando a lei prevê expressamente (art. 18).\n- **Excludentes de ilicitude.** Não há crime em estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito (art. 23). A legítima defesa é definida no art. 25.\n- **Imputabilidade.** Quem, por doença mental, era inteiramente incapaz de entender o caráter ilícito do fato é isento de pena (art. 26); menores de 18 anos são penalmente inimputáveis e ficam sujeitos à legislação especial (art. 27).\n- **Penas.** As penas são privativas de liberdade, restritivas de direitos e multa (art. 32), e a privativa pode ser cumprida em regime fechado, semiaberto ou aberto (art. 33). O juiz fixa a pena considerando culpabilidade, antecedentes, motivos e outras circunstâncias (art. 59). O tempo máximo de cumprimento é de 40 anos (art. 75).\n- **Prescrição.** O Estado perde o poder de punir depois de certo tempo, calculado pela pena máxima do crime (art. 109); a prescrição é uma das causas de extinção da punibilidade (art. 107).\n- **Crimes mais conhecidos.** Homicídio (art. 121), feminicídio (art. 121-A), lesão corporal (art. 129), furto (art. 155), roubo (art. 157), estelionato (art. 171), estupro (art. 213) e estupro de vulnerável (art. 217-A), peculato (art. 312), corrupção passiva (art. 317) e ativa (art. 333).\n\n## Mudanças recentes visíveis no texto\n\nAs notas mostram muitas alterações. A Lei nº 13.964, de 2019 (pacote anticrime), deu nova redação ao art. 75. A Lei nº 14.197, de 2021, incluiu o Título XII, sobre crimes contra o Estado Democrático de Direito. A Lei nº 14.994, de 2024, transformou o feminicídio em crime autônomo, com pena de 20 a 40 anos (art. 121-A). Leis de 2025 e 2026 alteraram, entre outros, os crimes sexuais contra vulneráveis (arts. 217-A a 218-C) e os de furto e roubo (arts. 155 e 157).",
+  "pontos": [
+    {"titulo": "Legalidade e lei penal no tempo", "arts": ["1", "2"]},
+    {"titulo": "Dolo e culpa", "arts": ["18"]},
+    {"titulo": "Excludentes de ilicitude e legítima defesa", "arts": ["23", "24", "25"]},
+    {"titulo": "Inimputabilidade e menoridade penal", "arts": ["26", "27"]},
+    {"titulo": "Concurso de pessoas", "arts": ["29"]},
+    {"titulo": "Espécies de pena e regimes", "arts": ["32", "33"]},
+    {"titulo": "Fixação da pena e limite de 40 anos", "arts": ["59", "75"]},
+    {"titulo": "Extinção da punibilidade e prescrição", "arts": ["107", "109"]},
+    {"titulo": "Homicídio e feminicídio", "arts": ["121", "121-A"]},
+    {"titulo": "Furto, roubo e estelionato", "arts": ["155", "157", "171"]},
+    {"titulo": "Crimes contra a dignidade sexual", "arts": ["213", "217-A"]},
+    {"titulo": "Crimes contra a administração pública", "arts": ["312", "317", "333"]},
+    {"titulo": "Crimes contra o Estado Democrático de Direito", "arts": ["359-L", "359-M"]}
+  ],
+  "gerado_por": "ia",
+  "modelo": "claude-opus-5-5",
+  "data": "2026-12-26",
+  "revisado": false,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-norma-pe.html",
+    "https://www12.senado.leg.br/noticias/materias/2019/12/26/pacote-anticrime-e-sancionado-com-vetos"
+  ]
+}
